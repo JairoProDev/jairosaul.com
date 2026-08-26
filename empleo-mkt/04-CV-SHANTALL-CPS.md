@@ -1,44 +1,20 @@
-# CV — Shantall Zarai Ascue Valdez
-### Versión para Asistente de Marketing · Clínica Peruano Suiza
-Una página. Completar correo si no es el que usa. No agregar “objetivo profesional” genérico.
+# CV Shantall — versión Clínica Peruano Suiza (datos reales)
 
----
+**Archivos para entregar**
+- Markdown (editar aquí): `CV_Shantall_Zarai_Ascue_Valdez_CPS.md`
+- Word / Google Docs: `CV_Shantall_Zarai_Ascue_Valdez_CPS.docx`
+- PDF: `CV_Shantall_Zarai_Ascue_Valdez_CPS.pdf`
+- Imprimir HTML: `04-CV-SHANTALL-imprimir.html`
 
-**SHANTALL ZARAI ASCUE VALDEZ**  
-Comunicadora · Contenido, marca y redes  
-Cusco, Perú · 990 551 461 · [correo] · linkedin.com/in/shantallzarai
+**Oferta contrastada**
+- Computrabajo: Asistente de Marketing · CLINICA PERUANO SUIZA · S/2.000 · presencial · Cusco · contrato por inicio o incremento de actividad. Texto completo del aviso en el primer mensaje de esta conversación.
+- LinkedIn (25 ago 2026): misma vacante, primer resultado en Cusco, publicada hace 1 día, “Be an early applicant”. Descripción detrás de login; el cuerpo coincide con Computrabajo.
 
-**Perfil**  
-Bachiller en Ciencias de la Comunicación (UNSAAC). Cofundadora y responsable de comunicación de ADIS, donde diseño y ejecuto estrategia de contenido, piezas gráficas y audiovisuales, redes y relación con clientes reales en Cusco. Experiencia institucional (Biblioteca Municipal) y de medio (Exitosa Noticias). Busco un rol de asistencia de marketing en salud donde el criterio y la producción importen más que el volumen de posts.
+**Qué se eliminó del .docx CMO_Founder (inventado)**
+Google Ads, Analytics, HubSpot, Meta Blueprint, YC, EducaciónIT, Google Actívate, “30+ clientes / 150% / 200%”, turismo 2019-2020, freelance 15+ startups LatAm, e-commerce $50K, SaaS 500 leads, 50K seguidores, YouTube, liderazgo municipal 2017, “Licenciada”, inglés profesional, shantallzarai.com, DiverEdu.
 
-**Experiencia**
+**Qué se añadió (lo que ella pasó + LinkedIn real)**
+Bachiller UNSAAC. Certificados Platzi, Embajada EE.UU./ICPNA, FemLab UTEC, quechua UNSAAC, operador de computadoras, eventos Cámara/Continental/Google AI+UPC, diploma MTPE al emprendimiento. Clientes ADIS nombrados sin métricas infladas. Inglés B1. Correo shan.asdez@gmail.com.
 
-**Cofundadora / CMO — ADIS** (Publicadis · Buscadis) · Cusco · 2023 – presente  
-- Estrategia de contenido y marca para el ecosistema digital ADIS y para negocios locales (servicios, turismo, retail).  
-- Producción de piezas gráficas y audiovisuales: concepto, diseño, video corto, publicación y seguimiento básico.  
-- Gestión de redes, tono de marca, outreach y reportes simples de alcance e interacción.  
-- Trabajo de punta a punta: del diagnóstico al calendario, sin agencia en el medio.
-
-**Comunicaciones y relaciones públicas — Biblioteca Municipal del Cusco “Gustavo Pérez Ocampo”** · sep 2023 – feb 2024  
-- Fotografía oficial, diseño gráfico y visibilidad en redes de una institución pública.  
-- Organización y protocolo de eventos institucionales.
-
-**Practicante / corresponsal Cusco — Exitosa Noticias**  
-- Cobertura, fotografía y video en ritmo de medio: plazos, precisión, cara pública.
-
-**Formación**  
-Bachiller en Ciencias de la Comunicación — Universidad Nacional de San Antonio Abad del Cusco (UNSAAC), 2019 – 2024.
-
-**Herramientas y oficios**  
-Gestión de redes · Canva · CapCut · fotografía · copy · calendario editorial · analítica básica (Meta) · protocolo de eventos · trabajo en equipo.
-
-**Idiomas**  
-Español (nativo) · Inglés ([completar: básico / intermedio / lectura]).
-
----
-
-Notas para no mentir en el PDF:
-- Si el título de licenciatura ya está, cambiar “Bachiller” por “Licenciada”. El aviso acepta ambos.
-- Valley Camp Peru (estrategia de contenido) entra solo si hay fechas claras; si no, no inflar.
-- No poner “experiencia en clínicas”. El diferencial es criterio de salud estudiado + producción real.
-- No poner los números de CPS en el CV (van en el one-pager).
+**Pendiente de confirmar con ella (no bloquea imprimir)**
+- Nada urgente. Teléfono personal confirmado. Inglés: B1 + programa acelerado 7 meses. Adobe en herramientas. Clientes ADIS enlistados con qué hizo cada uno.
