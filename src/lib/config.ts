@@ -15,27 +15,27 @@ export const siteConfig: SiteConfig = {
   social: [
     {
       platform: 'LinkedIn',
-      url: 'https://linkedin.com/in/JairoSaulProDev',
+      url: 'https://www.linkedin.com/in/jairosaulprodev/',
       icon: 'linkedin',
     },
     {
       platform: 'Twitter',
-      url: 'https://twitter.com/JairoSaulProDev',
+      url: 'https://x.com/jairoprodev',
       icon: 'twitter',
     },
     {
       platform: 'GitHub',
-      url: 'https://github.com/JairoSaulProDev',
+      url: 'https://github.com/JairoProDev',
       icon: 'github',
     },
     {
       platform: 'YouTube',
-      url: 'https://youtube.com/@JairoSaulProDev',
+      url: 'https://www.youtube.com/@jairosaulprodev',
       icon: 'youtube',
     },
     {
       platform: 'Instagram',
-      url: 'https://instagram.com/JairoSaulProDev',
+      url: 'https://www.instagram.com/jairosaulprodev/',
       icon: 'instagram',
     },
     {

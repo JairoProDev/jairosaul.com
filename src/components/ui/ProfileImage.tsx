@@ -28,6 +28,8 @@ export default function ProfileImage({ className = "", alt = "Profile" }: Profil
       width={400}
       height={400}
       priority
+      fetchPriority="high"
+      sizes="(max-width: 1024px) 256px, 320px"
     />
   );
 }
