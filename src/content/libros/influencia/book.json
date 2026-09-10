@@ -1,0 +1,23 @@
+{
+  "slug": "influencia",
+  "title": "Influencia",
+  "subtitle": "Persuasión y poder social",
+  "description": "Marcos sobre influencia, comunicación y cambio de conducta.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "influencia",
+    "persuasión"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "main",
+      "roman": "",
+      "title": "Contenido"
+    }
+  ],
+  "chapterCount": 11,
+  "totalReadingTime": 530
+}

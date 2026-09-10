@@ -1,0 +1,66 @@
+{
+  "slug": "pauta",
+  "title": "PAUTA",
+  "subtitle": "El libro completo de la publicidad pagada en redes sociales",
+  "description": "Manual completo de publicidad pagada en redes: Meta, TikTok, YouTube/Google y LinkedIn. De cero absoluto a nivel experta.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": true,
+  "tags": [
+    "publicidad",
+    "meta ads",
+    "tiktok ads",
+    "performance marketing",
+    "media buying"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "parte-i-fundamentos",
+      "roman": "I",
+      "title": "FUNDAMENTOS"
+    },
+    {
+      "id": "parte-ii-medicion-y-datos",
+      "roman": "II",
+      "title": "MEDICIÓN Y DATOS"
+    },
+    {
+      "id": "parte-iii-meta-facebook-instagram-whatsapp-messenger-threads",
+      "roman": "III",
+      "title": "META (Facebook, Instagram, WhatsApp, Messenger, Threads)"
+    },
+    {
+      "id": "parte-iv-tiktok",
+      "roman": "IV",
+      "title": "TIKTOK"
+    },
+    {
+      "id": "parte-v-google-youtube-linkedin-y-el-resto",
+      "roman": "V",
+      "title": "GOOGLE, YOUTUBE, LINKEDIN Y EL RESTO"
+    },
+    {
+      "id": "parte-vi-estrategia",
+      "roman": "VI",
+      "title": "ESTRATEGIA"
+    },
+    {
+      "id": "parte-vii-avanzado-y-tecnico",
+      "roman": "VII",
+      "title": "AVANZADO Y TÉCNICO"
+    },
+    {
+      "id": "parte-viii-la-profesion",
+      "roman": "VIII",
+      "title": "LA PROFESIÓN"
+    },
+    {
+      "id": "parte-ix-practica",
+      "roman": "IX",
+      "title": "PRÁCTICA"
+    }
+  ],
+  "chapterCount": 28,
+  "totalReadingTime": 177
+}

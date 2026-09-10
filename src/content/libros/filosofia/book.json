@@ -1,0 +1,22 @@
+{
+  "slug": "filosofia",
+  "title": "Filosofía",
+  "subtitle": "Mapas mentales para pensar con claridad",
+  "description": "Apuntes y ensayos de filosofía aplicados a decisión, ética y vida práctica.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "filosofía"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "main",
+      "roman": "",
+      "title": "Contenido"
+    }
+  ],
+  "chapterCount": 23,
+  "totalReadingTime": 744
+}

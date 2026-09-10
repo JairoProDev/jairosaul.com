@@ -79,7 +79,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       label: 'Notas',
-      description: 'SEO, turismo, ideas y recursos',
+      description: 'SEO, libros, turismo, ideas y recursos',
       children: [
         {
           label: 'SEO técnico',
@@ -100,6 +100,11 @@ export const siteConfig: SiteConfig = {
           label: 'Ideas',
           href: '/ideas',
           description: 'Startups, tecnología, hábitos',
+        },
+        {
+          label: 'Libros',
+          href: '/libros',
+          description: 'PAUTA y manuales para leer y escuchar',
         },
         {
           label: 'Recursos',

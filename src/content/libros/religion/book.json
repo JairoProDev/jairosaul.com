@@ -1,0 +1,24 @@
+{
+  "slug": "religion",
+  "title": "Religión",
+  "subtitle": "Historia, ideas y tensiones de las tradiciones religiosas",
+  "description": "Serie de capítulos sobre religiones del mundo, poder, ciencia y espiritualidad contemporánea.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "religión",
+    "historia",
+    "filosofía"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "main",
+      "roman": "",
+      "title": "Contenido"
+    }
+  ],
+  "chapterCount": 45,
+  "totalReadingTime": 1519
+}

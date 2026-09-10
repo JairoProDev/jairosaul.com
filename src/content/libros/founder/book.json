@@ -1,0 +1,23 @@
+{
+  "slug": "founder",
+  "title": "Founder",
+  "subtitle": "Oficio de construir empresas",
+  "description": "Playbooks y notas para founders técnicos y operadores.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "startups",
+    "founder"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "main",
+      "roman": "",
+      "title": "Contenido"
+    }
+  ],
+  "chapterCount": 21,
+  "totalReadingTime": 325
+}

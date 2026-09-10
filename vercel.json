@@ -4,8 +4,9 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "outputDirectory": ".next",
-  "regions": ["iad1"],
-  
+  "regions": [
+    "iad1"
+  ],
   "rewrites": [
     {
       "source": "/vector",
@@ -16,7 +17,6 @@
       "destination": "https://vector-livid.vercel.app/:path*"
     }
   ],
-
   "headers": [
     {
       "source": "/demos/(.*)",
@@ -127,6 +127,16 @@
     {
       "source": "/proyectos/:slug",
       "destination": "/projects/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/books",
+      "destination": "/libros",
+      "permanent": true
+    },
+    {
+      "source": "/books/:path*",
+      "destination": "/libros/:path*",
       "permanent": true
     }
   ]

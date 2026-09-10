@@ -1,0 +1,23 @@
+{
+  "slug": "human-optimization",
+  "title": "Science of Human Optimization",
+  "subtitle": "Ciencia del rendimiento humano",
+  "description": "Fundamentos, leyes, frameworks e investigaciones sobre optimización humana.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "performance",
+    "ciencia"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "main",
+      "roman": "",
+      "title": "Contenido"
+    }
+  ],
+  "chapterCount": 9,
+  "totalReadingTime": 486
+}

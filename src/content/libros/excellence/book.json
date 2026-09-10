@@ -1,0 +1,23 @@
+{
+  "slug": "excellence",
+  "title": "Excellence",
+  "subtitle": "Alto rendimiento y oficio",
+  "description": "Notas sobre excelencia personal y profesional.",
+  "author": "Jairo Saul Salas Quiñones",
+  "language": "es",
+  "featured": false,
+  "tags": [
+    "habits",
+    "excellence"
+  ],
+  "updated": "2026-09-10",
+  "parts": [
+    {
+      "id": "main",
+      "roman": "",
+      "title": "Contenido"
+    }
+  ],
+  "chapterCount": 14,
+  "totalReadingTime": 833
+}

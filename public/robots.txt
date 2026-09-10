@@ -21,6 +21,8 @@ Allow: /
 Allow: /sobre-mi
 Allow: /proyectos
 Allow: /ideas
+Allow: /libros
+Allow: /seo
 Allow: /manifiesto
 Allow: /vision
 Allow: /contacto
