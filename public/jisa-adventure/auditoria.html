@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Auditoría técnica — Jisa Adventure | Jairo Saul</title>
+  <style>
+    :root {
+      --bg: #0b1c24;
+      --card: #122a33;
+      --text: #e8f1f4;
+      --muted: #9bb4bd;
+      --accent: #3ecf8e;
+      --warn: #f0b429;
+      --crit: #ff6b6b;
+      --border: #1e3a45;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    h1 { font-size: 1.6rem; margin: 0 0 0.5rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    .pill {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .crit { background: color-mix(in srgb, var(--crit) 25%, transparent); color: var(--crit); }
+    .alta { background: color-mix(in srgb, var(--warn) 25%, transparent); color: var(--warn); }
+    .media { background: color-mix(in srgb, var(--accent) 20%, transparent); color: var(--accent); }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+      margin: 1rem 0;
+    }
+    h2 { font-size: 1.15rem; margin: 0.4rem 0 0.75rem; }
+    h3 { font-size: 0.95rem; color: var(--muted); margin: 1rem 0 0.35rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    p { margin: 0.4rem 0; }
+    ul { margin: 0.35rem 0; padding-left: 1.2rem; }
+    .impact { color: var(--accent); }
+    a { color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 0.75rem 0; }
+    th, td { text-align: left; padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.65rem 1rem;
+      background: var(--accent);
+      color: #062016;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+    @media print {
+      body { background: #fff; color: #111; }
+      article { break-inside: avoid; border-color: #ccc; background: #fafafa; }
+      .pill.crit { color: #b00020; }
+      a { color: #0a5; }
+      .cta { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="meta">Auditoría preliminar · 14 septiembre 2026 · noindex</div>
+      <h1>jisaadventure.com — hallazgos técnicos con impacto comercial</h1>
+      <p class="meta">
+        Preparado por <strong>Jairo Saul Salas Quiñones</strong> · Cusco ·
+        Desarrollo web y SEO técnico<br />
+        +51 953 865 163 · JairoProDev@gmail.com ·
+        <a href="https://jairosaul.com/jisa-adventure">jairosaul.com/jisa-adventure</a>
+      </p>
+      <p>
+        Revisé el sitio en vivo (Next.js + Laravel en <code>sistema.jisaadventure.com</code>),
+        headers, sitemap, schema y rutas en inglés. Tres hallazgos principales para una reunión de 15 minutos.
+      </p>
+    </header>
+
+    <article>
+      <span class="pill crit">Crítico</span>
+      <h2>1. Tráfico internacional → muro en español</h2>
+      <h3>Impacto</h3>
+      <p class="impact">Precios en USD y reseñas en inglés, pero el sitio es solo ES. <code>/en</code> responde 404. Cero hreflang. El viajero que llega de TikTok/IG choca con el idioma antes de reservar.</p>
+      <h3>Evidencia</h3>
+      <ul>
+        <li><code>lang="es"</code>, <code>og:locale=es_PE</code></li>
+        <li><code>curl -I /en</code> → HTTP 404</li>
+        <li>Product Offer ya declara <code>priceCurrency</code> USD en fichas</li>
+      </ul>
+      <h3>Solución 30 días</h3>
+      <p>Landing EN del top tour + hreflang ES↔EN en top 3 fichas. No hace falta traducir todo el catálogo el mes 1.</p>
+    </article>
+
+    <article>
+      <span class="pill crit">Crítico</span>
+      <h2>2. HTML de 500–700 KB sin CDN (VPS en EE.UU.)</h2>
+      <h3>Impacto</h3>
+      <p class="impact">Marketing paga clics sociales; el documento HTML solo ya es demasiado pesado en 4G. Hostinger Phoenix sin CDN delante.</p>
+      <h3>Evidencia (14 sep 2026)</h3>
+      <table>
+        <thead><tr><th>URL</th><th>HTML</th></tr></thead>
+        <tbody>
+          <tr><td>/</td><td>~534 KB</td></tr>
+          <tr><td>/tours/machu-picchu-full-day</td><td>~713 KB</td></tr>
+          <tr><td>/tours-cusco</td><td>~616 KB</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>IP <code>93.188.164.132</code> · nginx · Next.js prerender</li>
+        <li>Sin <code>cf-ray</code> / CDN</li>
+        <li>HSTS sí; faltan CSP, X-Content-Type-Options, Referrer-Policy</li>
+      </ul>
+      <h3>Solución</h3>
+      <p>Cloudflare delante del VPS · techo a anchos de <code>/_next/image</code> · dieta de payload en hubs · runbook de backups.</p>
+    </article>
+
+    <article>
+      <span class="pill alta">Alto</span>
+      <h2>3. Typos sistémicos del CMS (confianza)</h2>
+      <h3>Impacto</h3>
+      <p class="impact">Venden 11 años, +10K viajeros y 4.8★ — y en el primer scroll se lee “Viajeros satisfecho” y “profecional”.</p>
+      <h3>Evidencia</h3>
+      <ul>
+        <li>“Viajeros satisfecho”</li>
+        <li><code>profecional</code> (home y ficha Machu Picchu)</li>
+        <li>“Diseñador Gràfico” · “mas de 10.000” · placeholder <code>jisaAdventure@gmail.com</code></li>
+      </ul>
+      <h3>Solución</h3>
+      <p>Barrido de includes en Laravel <code>sistema</code> + checklist de publicación con marketing/diseño. Victoria visible en semana 1.</p>
+    </article>
+
+    <article>
+      <span class="pill alta">Alto</span>
+      <h2>4. Schema de reseñas incompleto</h2>
+      <p>Tours tienen Product + Offer + FAQPage (bien). Falta <code>aggregateRating</code> pese al claim 4.8★. CTR de estrellas en Google no cobrado.</p>
+    </article>
+
+    <article>
+      <span class="pill media">Medio</span>
+      <h2>5. Ops SEO / seguridad</h2>
+      <ul>
+        <li><code>/contacto</code> fuera del sitemap (~63 URLs)</li>
+        <li>Security headers incompletos</li>
+        <li>Landings de campaña hoy viven en Beacons; faltan LPs first-party con UTM</li>
+      </ul>
+    </article>
+
+    <section>
+      <h2>Alineación con la convocatoria Web Master</h2>
+      <p>
+        El aviso pide mantenimiento, actualizaciones, velocidad/seguridad, SEO técnico,
+        hosting/backups y landings de marketing. Eso mapea 1:1 a los gaps de arriba —
+        sobre un stack que ya es moderno (Next.js), no sobre “hacer una web nueva”.
+      </p>
+      <p>
+        Plan 30/60/90: quick wins de confianza → CDN + landings de campaña → capa EN + ownership.
+      </p>
+      <a class="cta" href="mailto:JairoProDev@gmail.com?subject=Auditor%C3%ADa%20Jisa%20Adventure">Escribir a Jairo</a>
+    </section>
+
+    <footer>
+      <p>
+        Esto es un regalo de una sola vez para conversar. No es una prueba de trabajo gratuita.
+        Stack detectado: Next.js App Router · Laravel admin · GTM-KNG3P5MC · Hostinger VPS.
+      </p>
+      <p>© 2026 Jairo Saul Salas Quiñones · Cusco, Perú</p>
+    </footer>
+  </div>
+</body>
+</html>

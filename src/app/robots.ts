@@ -6,7 +6,15 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin/', '/private/', '/api/', '/peru-grand-travel', '/peru-grand-travel/'],
+        disallow: [
+          '/admin/',
+          '/private/',
+          '/api/',
+          '/peru-grand-travel',
+          '/peru-grand-travel/',
+          '/jisa-adventure',
+          '/jisa-adventure/',
+        ],
       },
     ],
     sitemap: 'https://jairosaul.com/sitemap.xml',
