@@ -136,6 +136,13 @@ const nextConfig = {
       { source: '/proyectos/:slug', destination: '/projects/:slug', permanent: true },
     ];
   },
+
+  async rewrites() {
+    return [
+      { source: '/migration', destination: '/migration/index.html' },
+      { source: '/migration/', destination: '/migration/index.html' },
+    ];
+  },
 };
 
 export default nextConfig;

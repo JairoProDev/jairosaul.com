@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>Migración SEO PGT · 4 sep 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Andada+Pro:wght@500;700&family=Schibsted+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ink:#122a66; --blue:#193a8a; --orange:#e87722; --paper:#eef1f6;
+  --line:#b8c2d0; --muted:#3d4a5c; --bad:#b42318; --ok:#176b4a; --card:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font-family:"Andada Pro",Palatino,serif}
+.slide{display:none;min-height:100%;padding:3.2vh 3.5vw 7.5vh;flex-direction:column;justify-content:stretch}
+.slide.on{display:flex}
+.kicker{font-family:"Schibsted Grotesk",sans-serif;font-size:.85rem;font-weight:700;color:var(--orange);margin:0 0 .35rem;letter-spacing:.02em}
+h1{font-size:clamp(1.65rem,3.6vw,2.75rem);font-weight:700;line-height:1.12;margin:0 0 .55rem;max-width:100%}
+p,li{font-size:clamp(1.05rem,1.65vw,1.28rem);line-height:1.38;margin:.22em 0}
+.muted{color:var(--muted)}
+.grow{flex:1;display:flex;flex-direction:column;min-height:0}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.9rem;margin:.4rem 0;flex:1}
+.num{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(2.2rem,5vw,3.6rem);font-weight:700;line-height:.92;color:var(--blue);letter-spacing:-.03em;background:var(--card);border:1px solid var(--line);padding:.85rem 1rem}
+.num span{display:block;font-family:"Andada Pro",serif;font-size:clamp(.9rem,1.3vw,1.05rem);font-weight:500;letter-spacing:0;color:var(--muted);margin-top:.45rem;line-height:1.25}
+.num.bad{color:var(--bad)}.num.ok{color:var(--ok)}
+table{border-collapse:collapse;width:100%;margin-top:.25rem;font-size:clamp(.95rem,1.35vw,1.15rem);flex:1}
+th,td{text-align:left;padding:.55rem .55rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Schibsted Grotesk",sans-serif;font-size:.78rem;font-weight:700;color:var(--orange)}
+ul.dense{margin:.15rem 0 0;padding-left:1.15rem;columns:1;flex:1}
+ul.dense.two-col{columns:2;column-gap:2rem}
+ul.dense li{break-inside:avoid;margin:.35em 0;font-size:clamp(1.05rem,1.55vw,1.25rem)}
+.links{display:flex;flex-wrap:wrap;gap:.55rem .9rem;margin-top:auto;padding-top:.8rem;font-family:"Schibsted Grotesk",sans-serif;font-size:.9rem}
+a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.cols{display:grid;grid-template-columns:1.05fr .95fr;gap:1rem;flex:1;min-height:0}
+.cols.three{grid-template-columns:1fr 1fr 1fr}
+.shot{border:1px solid var(--line);background:var(--card);overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.shot img{display:block;width:100%;flex:1;object-fit:cover;object-position:top;max-height:none;min-height:42vh}
+.shot .cap{font-family:"Schibsted Grotesk",sans-serif;font-size:.82rem;padding:.45rem .55rem;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:.5rem;align-items:center}
+.chip{display:inline-block;font-family:"Schibsted Grotesk",sans-serif;font-size:.75rem;padding:.2rem .5rem;border:1px solid var(--line);background:#fff}
+.bar{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.4rem .85rem;background:#fff;border-top:1px solid var(--line);font-family:"Schibsted Grotesk",sans-serif;font-size:.72rem;color:var(--muted);z-index:20;gap:.5rem}
+.bar button{background:var(--blue);color:#fff;border:0;padding:.35rem .75rem;cursor:pointer;font-size:.78rem;font-family:inherit}
+.bar button.ghost{background:#fff;color:var(--blue);border:1px solid var(--line)}
+#toc{position:fixed;top:0;right:0;bottom:2.5rem;width:min(300px,90vw);background:#fff;border-left:1px solid var(--line);transform:translateX(100%);transition:transform .2s;z-index:30;padding:1rem;overflow:auto}
+#toc.open{transform:none}
+#toc h2{font-family:"Schibsted Grotesk",sans-serif;font-size:.85rem;margin:0 0 .5rem}
+#toc button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.4rem 0;cursor:pointer;font:inherit;font-size:.88rem;color:var(--ink)}
+.toolbar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.35rem 0}
+.toolbar input,.toolbar select{font-family:"Schibsted Grotesk",sans-serif;font-size:.88rem;padding:.4rem .55rem;border:1px solid var(--line);background:#fff}
+.itable-wrap{overflow:auto;flex:1;border:1px solid var(--line);background:#fff;min-height:55vh}
+.itable{margin:0;font-size:.88rem}
+.itable th{cursor:pointer;user-select:none;position:sticky;top:0;background:#fff;z-index:2;white-space:nowrap;padding:.5rem .4rem}
+.itable th.sorted{color:var(--blue)}
+.itable td{padding:.42rem .4rem}
+.itable td.numcell{font-family:"Schibsted Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.itable tr.hl{background:#fff4e8}
+.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;flex:1}
+.compare .box{border:1px solid var(--line);background:var(--card);padding:1rem 1.05rem;display:flex;flex-direction:column}
+.compare .box h3{font-family:"Schibsted Grotesk",sans-serif;font-size:1.05rem;margin:0 0 .5rem;color:var(--blue)}
+.compare .box ul{flex:1;margin:0;padding-left:1.05rem}
+.compare .box li{font-size:1.05rem;margin:.28em 0}
+.tag-bad{color:var(--bad);font-weight:700}.tag-ok{color:var(--ok);font-weight:700}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:.15rem 1.2rem;flex:1}
+.meta-grid div{border-bottom:1px solid var(--line);padding:.45rem 0;font-size:clamp(1rem,1.4vw,1.18rem)}
+.meta-grid b{font-family:"Schibsted Grotesk",sans-serif;font-size:.78rem;color:var(--orange);display:block}
+@media(max-width:900px){
+  .cols,.cols.three,.compare,.meta-grid,ul.dense.two-col{grid-template-columns:1fr;columns:1}
+  .shot img{min-height:28vh}
+}
+@media print{.bar,#toc{display:none!important}.slide{display:flex!important;min-height:100vh;page-break-after:always;background:#fff}}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<section class="slide on" data-title="1. Contexto">
+  <p class="kicker">1 / 18 · Contexto</p>
+  <h1>WP, Drupal y next.</h1>
+  <div class="grow">
+  <table>
+    <tr><th>Sitio</th><th>URL</th><th>Rol</th><th>Estado</th></tr>
+    <tr>
+      <td><strong>WordPress</strong></td>
+      <td><a href="https://www.perugrandtravel.com/" target="_blank" rel="noopener">www.perugrandtravel.com</a></td>
+      <td>Producción · Google · clientes</td>
+      <td>Vivo · GSC/GA4 · lento · historial spam /vip /apps</td>
+    </tr>
+    <tr>
+      <td><strong>Drupal</strong></td>
+      <td><a href="http://147.135.114.64/" target="_blank" rel="noopener">147.135.114.64</a></td>
+      <td>Staging migración · Commerce</td>
+      <td>Aliases /tour/slug · LCP alto · sin schema · IP no debería indexarse</td>
+    </tr>
+    <tr>
+      <td><strong>next.</strong></td>
+      <td><a href="https://next.perugrandtravel.com/" target="_blank" rel="noopener">next.perugrandtravel.com</a></td>
+      <td>Lab + CMS Payload</td>
+      <td><strong>noindex</strong> · techo de velocidad/schema · sin clics GSC</td>
+    </tr>
+  </table>
+  </div>
+  <div class="links">
+    <a href="https://www.perugrandtravel.com/" target="_blank" rel="noopener">WP home</a>
+    <a href="http://147.135.114.64/" target="_blank" rel="noopener">Drupal</a>
+    <a href="https://next.perugrandtravel.com/" target="_blank" rel="noopener">next.</a>
+    <a href="https://next.perugrandtravel.com/admin/" target="_blank" rel="noopener">CMS /admin</a>
+  </div>
+</section>
+
+<section class="slide" data-title="2. Asignaciones">
+  <p class="kicker">2 / 18 · Asignaciones</p>
+  <h1>Reparto 25 ago</h1>
+  <div class="grow">
+  <table>
+    <tr><th>Persona</th><th>Tours</th><th>Blogs</th><th>Cantidad</th></tr>
+    <tr><td>Areli</td><td>1</td><td>3</td><td>~18 · ~113</td></tr>
+    <tr><td>Lizet</td><td>2</td><td>2</td><td>~18 · ~113</td></tr>
+    <tr><td><strong>Jairo</strong></td><td><strong>3</strong></td><td><strong>4</strong></td><td><strong>18 · 115</strong></td></tr>
+    <tr><td>Ricardo</td><td>4</td><td>1</td><td>~18 · ~113</td></tr>
+  </table>
+  <div class="nums" style="margin-top:.8rem">
+    <div class="num">19.734<span>impr. tours · pos 39,2 · 0 top 10</span></div>
+    <div class="num">99.857<span>impr. blogs · 32 clics · 83 en 0</span></div>
+    <div class="num">73<span>tours EN totales</span></div>
+    <div class="num">454<span>blogs EN totales</span></div>
+  </div>
+  </div>
+</section>
+
+<section class="slide" data-title="3. Tabla 18 tours">
+  <p class="kicker">3 / 18 · Mis 18 tours</p>
+  <h1>Bloque 3 · ordenable</h1>
+  <div class="grow">
+  <div class="toolbar">
+    <input id="tourFilter" type="search" placeholder="Filtrar…" style="min-width:200px;flex:1" />
+    <select id="tourPreset">
+      <option value="">Orden…</option>
+      <option value="impr">Impresiones</option>
+      <option value="pos">Posición</option>
+      <option value="ctr">CTR</option>
+      <option value="seo_score">SEO score</option>
+    </select>
+    <span class="chip" id="tourCount">18</span>
+  </div>
+  <div class="itable-wrap">
+    <table class="itable" id="toursTable">
+      <thead><tr>
+        <th data-k="n">#</th><th data-k="titulo">Tour</th><th data-k="slug">Slug</th>
+        <th data-k="keyword">Keyword</th><th data-k="impr">Impr.</th>
+        <th data-k="clicks">Clics</th><th data-k="ctr">CTR%</th>
+        <th data-k="pos">Pos.</th><th data-k="seo_score">SEO</th><th>Links</th>
+      </tr></thead>
+      <tbody id="toursBody"></tbody>
+    </table>
+  </div>
+  </div>
+</section>
+
+<section class="slide" data-title="4. Insights">
+  <p class="kicker">4 / 18 · Insights</p>
+  <h1>Lectura del lote</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>19.734 impr. en tours y <strong>ninguno en top 10</strong>.</li>
+    <li>1 clic por tour en el Sheet (cola larga, sin ganador).</li>
+    <li>Quick wins pos 11–30: Salkantay 5D, Planetarium, Spectacular Cusco, Express 3D.</li>
+    <li>Humantay: 1.107 impr. · pos 67,8.</li>
+    <li>Blogs: Things MP pos ~5,8 · 6.115 impr. · 1 clic → problema de CTR.</li>
+    <li>Top 10 blogs: ~12k impr. · ~8 clics · CTR ~0,07%.</li>
+    <li>GA4: ficha Salkantay ~13 sesiones vs /packages/ ~540.</li>
+    <li>115/115 blogs: URL limpia ≠ URL con categoría indexada.</li>
+  </ul>
+  </div>
+</section>
+
+<section class="slide" data-title="5. Tour WP">
+  <p class="kicker">5 / 18 · Piloto en WordPress</p>
+  <h1>Salkantay SKY 5D</h1>
+  <div class="grow cols">
+    <div class="shot">
+      <img src="capturas/01-wp-salkantay.png" alt="Salkantay WP" />
+      <div class="cap"><span>www</span><a href="https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">Abrir ↗</a></div>
+    </div>
+    <div class="meta-grid">
+      <div><b>Slug</b>the-classic-salkantay-trek-5d</div>
+      <div><b>Precio</b>US$ 731</div>
+      <div><b>Keyword</b>salkantay trek 5 days</div>
+      <div><b>Rank Math</b>81</div>
+      <div><b>GSC Sheet</b>1 clic · 1.218 impr. · pos 26,79</div>
+      <div><b>CTR</b>0,08%</div>
+      <div><b>GA4 sesiones</b>13 (packages 540)</div>
+      <div><b>PSI 28 ago</b><span class="tag-bad">55</span> · LCP 6,8 s</div>
+      <div><b>FCP / CLS</b>4,5 s · 0,17</div>
+      <div><b>Schema</b>Product parcial · WA sí</div>
+    </div>
+  </div>
+  <div class="links">
+    <a href="https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">Tour live</a>
+    <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.perugrandtravel.com%2Ftour%2Fthe-classic-salkantay-trek-5d%2F" target="_blank" rel="noopener">PSI informe (WP)</a>
+  </div>
+</section>
+
+<section class="slide" data-title="6. Problemas del tour">
+  <p class="kicker">6 / 18 · Problemas · Salkantay</p>
+  <h1>En esta ficha</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>LCP 6,8 s (hero / peso).</li>
+    <li>TTFB ~2,4 s · payload ~7,5 MB.</li>
+    <li>CSS/JS de Tourmaster + Goodlayers.</li>
+    <li>Posición 26,8 (casi pág. 3).</li>
+    <li>1.218 impr. · 1 clic (snippet débil).</li>
+    <li>Schema incompleto (sin TouristTrip/FAQ).</li>
+    <li>Pocas sesiones directas vs hub /packages/.</li>
+    <li>CLS 0,17 (layout shift).</li>
+  </ul>
+  </div>
+  <div class="links"><a href="https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">Ver ficha WP</a><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.perugrandtravel.com%2Ftour%2Fthe-classic-salkantay-trek-5d%2F" target="_blank" rel="noopener">PSI WP</a></div>
+</section>
+
+<section class="slide" data-title="7. Problemas del lote">
+  <p class="kicker">7 / 18 · Problemas · mi lote</p>
+  <h1>Bloque 3 y 4</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>0 tours en top 10 · ~20k impr.</li>
+    <li>Humantay volumen + pos 67.</li>
+    <li>83/115 blogs en 0 clics.</li>
+    <li>Things MP / Museums: top 10 + CTR ~0.</li>
+    <li>Canibalización URL en los 115 blogs.</li>
+    <li>Export “Palabras = 0” no es fiable.</li>
+    <li>Maestro Drupal: casi todo pendiente de QA SEO.</li>
+    <li>Humantay: único marcado seo_ok (piloto).</li>
+  </ul>
+  </div>
+</section>
+
+<section class="slide" data-title="8. Problemas del sitio">
+  <p class="kicker">8 / 18 · Problemas · sitio</p>
+  <h1>Fuera de mi bloque</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>~24 URLs spam en /vip/ y /apps/.</li>
+    <li>Plugin hell en muchas fichas (no solo el piloto).</li>
+    <li>54 grupos de canibalización en el Sheet.</li>
+    <li>~40 URLs GSC sin ficha en el export.</li>
+    <li>Gaps hreflang EN / ES / PT.</li>
+    <li>KPI chat legacy ≠ whatsapp_click (12).</li>
+  </ul>
+  </div>
+</section>
+
+<section class="slide" data-title="9. Drupal general">
+  <p class="kicker">9 / 18 · Migración Drupal</p>
+  <h1>Reglas de cutover</h1>
+  <div class="grow">
+  <table>
+    <tr><th>Tema</th><th>Acción</th><th>Para qué</th></tr>
+    <tr><td>Pathauto</td><td>/tour/{slug} = WP</td><td>No romper ranking por URL</td></tr>
+    <tr><td>301 blogs</td><td>CSV 454 filas categoría → limpia</td><td>Cerrar canibalización</td></tr>
+    <tr><td>Canonical</td><td>Una URL por ficha</td><td>Señal única a Google</td></tr>
+    <tr><td>Staging</td><td>noindex o auth en IP</td><td>No indexar pruebas</td></tr>
+    <tr><td>Seguridad</td><td>Cerrar /vip /apps · WAF · roles</td><td>No repetir inyección</td></tr>
+    <tr><td>Medios</td><td>JPEG + ALT (WebP falla a menudo)</td><td>Media Library acepta</td></tr>
+    <tr><td>Metatag</td><td>Title/meta del clipboard</td><td>Snippet consistente</td></tr>
+  </table>
+  </div>
+  <div class="links"><a href="http://147.135.114.64/" target="_blank" rel="noopener">Drupal staging</a></div>
+</section>
+
+<section class="slide" data-title="10. Tour en Drupal">
+  <p class="kicker">10 / 18 · Salkantay en Drupal</p>
+  <h1>Migración del piloto</h1>
+  <div class="grow cols">
+    <div class="shot">
+      <img src="capturas/02-drupal-salkantay.png" alt="Salkantay Drupal" />
+      <div class="cap"><span>staging</span><a href="http://147.135.114.64/tour/the-classic-salkantay-trek-5d" target="_blank" rel="noopener">Abrir ↗</a></div>
+    </div>
+    <div class="meta-grid">
+      <div><b>Alias</b>/tour/the-classic-salkantay-trek-5d</div>
+      <div><b>Contenido</b>HTML v7 / tabs</div>
+      <div><b>PSI (28 ago /product/9)</b><span class="tag-bad">13</span></div>
+      <div><b>LCP</b><span class="tag-bad">18,2 s</span></div>
+      <div><b>JSON-LD</b><span class="tag-bad">0</span></div>
+      <div><b>Conversión</b>Cart Commerce (vs WA)</div>
+      <div><b>Cache staging</b>private / no-cache</div>
+      <div><b>Precio / fotos</b>Visibles</div>
+    </div>
+  </div>
+  <div class="links">
+    <a href="http://147.135.114.64/tour/the-classic-salkantay-trek-5d" target="_blank" rel="noopener">Tour Drupal</a>
+    <a href="https://pagespeed.web.dev/analysis?url=http%3A%2F%2F147.135.114.64%2Ftour%2Fthe-classic-salkantay-trek-5d" target="_blank" rel="noopener">PSI informe (Drupal)</a>
+  </div>
+</section>
+
+<section class="slide" data-title="11. Mejoras del tour">
+  <p class="kicker">11 / 18 · Mejoras · piloto</p>
+  <h1>Qué se aplicó a Salkantay</h1>
+  <div class="grow cols">
+    <div>
+      <ul class="dense">
+        <li>URL WP = Drupal (pathauto).</li>
+        <li>Pack HTML v7 para pegar.</li>
+        <li>Title + meta en maestro / clipboard.</li>
+        <li>Imágenes → JPEG + ALT.</li>
+        <li>Modelo next.: PSI 100 · LCP 1,4 s · schema · WA medible.</li>
+      </ul>
+      <div class="nums" style="margin-top:.6rem">
+        <div class="num ok">100<span>PSI next.</span></div>
+        <div class="num ok">1,4s<span>LCP</span></div>
+        <div class="num">12<span>whatsapp_click</span></div>
+      </div>
+    </div>
+    <div class="shot">
+      <img src="capturas/03-next-salkantay.png" alt="Salkantay next" />
+      <div class="cap"><span>next. noindex</span><a href="https://next.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">Abrir ↗</a></div>
+    </div>
+  </div>
+  <div class="links">
+    <a href="https://next.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">Tour next.</a>
+    <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnext.perugrandtravel.com%2Ftour%2Fthe-classic-salkantay-trek-5d%2F" target="_blank" rel="noopener">PSI informe (next.)</a>
+  </div>
+</section>
+
+<section class="slide" data-title="12. Mejoras generales">
+  <p class="kicker">12 / 18 · Mejoras · catálogo</p>
+  <h1>Reutilizable en todo</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>Checklist Pathauto + Metatag (5 min).</li>
+    <li>redirects-blog-301.csv (454).</li>
+    <li>Manual de medios (hero, OG, video).</li>
+    <li>media:audit / media:fix + score CMS.</li>
+    <li>Blogs modelo: Things MP, Circuit 3, Museums.</li>
+    <li>Things MP www 28 ago (title 44) → Drupal.</li>
+    <li>GTM v2: whatsapp_click limpio.</li>
+  </ul>
+  <div class="cols three" style="margin-top:.6rem;flex:0;min-height:28vh">
+    <div class="shot"><img src="capturas/04-wp-things-mp.png" alt="Things WP" /><div class="cap"><span>Things WP</span><a href="https://www.perugrandtravel.com/blog/things-to-do-in-machu-picchu/" target="_blank" rel="noopener">↗</a></div></div>
+    <div class="shot"><img src="capturas/05-drupal-things-mp.png" alt="Things Drupal" /><div class="cap"><span>Drupal</span><a href="http://147.135.114.64/blog/things-to-do-in-machu-picchu" target="_blank" rel="noopener">↗</a></div></div>
+    <div class="shot"><img src="capturas/06-next-things-mp.png" alt="Things next" /><div class="cap"><span>next.</span><a href="https://next.perugrandtravel.com/blog/things-to-do-in-machu-picchu/" target="_blank" rel="noopener">↗</a></div></div>
+  </div>
+  </div>
+</section>
+
+<section class="slide" data-title="13. Mediciones">
+  <p class="kicker">13 / 18 · Mediciones</p>
+  <h1>Salkantay · 28 ago mobile</h1>
+  <div class="grow">
+  <table>
+    <tr><th>Métrica</th><th>WP</th><th>Drupal</th><th>next.</th></tr>
+    <tr><td>Performance</td><td>55</td><td class="tag-bad">13</td><td class="tag-ok">100</td></tr>
+    <tr><td>LCP</td><td>6,8 s</td><td class="tag-bad">18,2 s</td><td class="tag-ok">1,4 s</td></tr>
+    <tr><td>FCP</td><td>4,5 s</td><td>3,2 s</td><td class="tag-ok">0,5 s</td></tr>
+    <tr><td>CLS</td><td>0,17</td><td>0,38</td><td class="tag-ok">0</td></tr>
+    <tr><td>JSON-LD</td><td>Product parcial</td><td>0</td><td>TouristTrip + FAQ</td></tr>
+    <tr><td>WhatsApp</td><td>Sí</td><td>Cart</td><td>Sí + evento</td></tr>
+    <tr><td>Indexación</td><td>www</td><td>IP (riesgo)</td><td>noindex</td></tr>
+  </table>
+  </div>
+  <div class="links">
+    <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.perugrandtravel.com%2Ftour%2Fthe-classic-salkantay-trek-5d%2F" target="_blank" rel="noopener">PSI WP</a>
+    <a href="https://pagespeed.web.dev/analysis?url=http%3A%2F%2F147.135.114.64%2Ftour%2Fthe-classic-salkantay-trek-5d" target="_blank" rel="noopener">PSI Drupal</a>
+    <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnext.perugrandtravel.com%2Ftour%2Fthe-classic-salkantay-trek-5d%2F" target="_blank" rel="noopener">PSI next.</a>
+    <a href="https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">WP</a>
+    <a href="http://147.135.114.64/tour/the-classic-salkantay-trek-5d" target="_blank" rel="noopener">Drupal</a>
+    <a href="https://next.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/" target="_blank" rel="noopener">next.</a>
+  </div>
+</section>
+
+<section class="slide" data-title="14. Drupal vs WP">
+  <p class="kicker">14 / 18 · Drupal vs WP</p>
+  <h1>Ventajas para PGT</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>Commerce + entidad tour (no Tourmaster).</li>
+    <li>Pathauto predecible para 1:1.</li>
+    <li>Menos scripts aleatorios de plugins.</li>
+    <li>Campos SEO / Metatag por rol.</li>
+    <li>Pista oficial de cutover.</li>
+    <li>WP ya tuvo inyección spam.</li>
+  </ul>
+  </div>
+</section>
+
+<section class="slide" data-title="15. Límites Drupal">
+  <p class="kicker">15 / 18 · Límites</p>
+  <h1>Qué alcanza Drupal (y qué no)</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li><strong>Sí:</strong> URL, titles, 301, media, WA visible, noindex staging.</li>
+    <li><strong>Difícil:</strong> LCP tipo 1,4 s con Commerce + HTML grande.</li>
+    <li><strong>GEO:</strong> schema + FAQ + contenido; el CMS no lo inventa.</li>
+    <li><strong>SEO post-migración:</strong> no sube solo si el CTR sigue mal.</li>
+    <li><strong>Idiomas:</strong> hreflang hay que diseñarlo.</li>
+    <li><strong>Leads:</strong> eventos WA cableados, KPI limpio.</li>
+  </ul>
+  </div>
+</section>
+
+<section class="slide" data-title="16. Escenario ideal">
+  <p class="kicker">16 / 18 · Ideal</p>
+  <h1>next. + CMS propio</h1>
+  <div class="grow">
+  <ul class="dense two-col">
+    <li>Velocidad medida (PSI 100 / LCP 1,4 s).</li>
+    <li>Schema en código (TouristTrip, FAQ).</li>
+    <li>Payload: contador SEO, score media, ALT.</li>
+    <li>whatsapp_click como KPI.</li>
+    <li>Deploys controlados; menos superficie tipo /vip.</li>
+    <li>Hoy es lab (noindex): sirve de techo y de spec para Drupal.</li>
+  </ul>
+  </div>
+  <div class="links">
+    <a href="https://next.perugrandtravel.com/" target="_blank" rel="noopener">next.</a>
+    <a href="https://next.perugrandtravel.com/admin/" target="_blank" rel="noopener">/admin</a>
+  </div>
+</section>
+
+<section class="slide" data-title="17. Comparativa 3">
+  <p class="kicker">17 / 18 · Comparativa</p>
+  <h1>WP · Drupal · next.</h1>
+  <div class="grow compare">
+    <div class="box">
+      <h3>WordPress</h3>
+      <ul>
+        <li>Tráfico GSC/GA4 real</li>
+        <li>PSI 55 · LCP 6,8 s</li>
+        <li>Plugins pesados</li>
+        <li>Spam histórico</li>
+        <li>Schema parcial</li>
+      </ul>
+      <div class="links"><a href="https://www.perugrandtravel.com/" target="_blank" rel="noopener">Abrir</a></div>
+    </div>
+    <div class="box">
+      <h3>Drupal</h3>
+      <ul>
+        <li>Cutover oficial</li>
+        <li>PSI 13 · LCP 18 s</li>
+        <li>Pathauto OK</li>
+        <li>Sin JSON-LD</li>
+        <li>Cart vs WA</li>
+      </ul>
+      <div class="links"><a href="http://147.135.114.64/" target="_blank" rel="noopener">Abrir</a></div>
+    </div>
+    <div class="box">
+      <h3>next.</h3>
+      <ul>
+        <li>noindex</li>
+        <li>PSI 100 · LCP 1,4 s</li>
+        <li>Schema completo</li>
+        <li>CMS + media score</li>
+        <li>WA medible</li>
+      </ul>
+      <div class="links"><a href="https://next.perugrandtravel.com/" target="_blank" rel="noopener">Abrir</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="18. Entregables">
+  <p class="kicker">18 / 18 · Entregables</p>
+  <h1>Qué paso al equipo</h1>
+  <div class="grow">
+  <table>
+    <tr><th>Archivo / tool</th><th>Qué es</th><th>Para qué</th><th>Beneficio</th></tr>
+    <tr><td>jairo-migracion-maestro.csv</td><td>Tablero 18+115</td><td>Estado por URL</td><td>No migrar a ciegas</td></tr>
+    <tr><td>HTML v7 / packs</td><td>Cuerpo en tabs</td><td>Pegar en Drupal</td><td>Menos pelea builder</td></tr>
+    <tr><td>Clipboard titles</td><td>Title/meta listos</td><td>Metatag</td><td>Snippet sin inventar</td></tr>
+    <tr><td>redirects-blog-301.csv</td><td>454 redirects</td><td>Cutover blogs</td><td>Cierra canibalización</td></tr>
+    <tr><td>optimize-tour-images.mjs</td><td>Script JPEG+ALT</td><td>Media Library</td><td>Drupal acepta archivo</td></tr>
+    <tr><td>MANUAL-MEDIOS…</td><td>Reglas hero/OG/video</td><td>QA editorial</td><td>Misma regla SEO+redes</td></tr>
+    <tr><td>media:audit / fix</td><td>Nota 0–100</td><td>Antes de publicar</td><td>Menos LCP por foto</td></tr>
+    <tr><td>Score en /admin/</td><td>UI al pegar hero</td><td>Editor CMS</td><td>Sin terminal</td></tr>
+  </table>
+  </div>
+  <div class="links">
+    <a href="https://next.perugrandtravel.com/admin/" target="_blank" rel="noopener">CMS</a>
+    <span class="chip">pgt/03-seo/datos/</span>
+    <span class="chip">guias/MANUAL-MEDIOS-SEO-GEO.md</span>
+  </div>
+</section>
+
+</div>
+
+<div id="toc"><h2>Índice</h2><div id="tocList"></div></div>
+<div class="bar">
+  <span id="pos">1</span>
+  <span id="stageLabel"></span>
+  <span>← → · F11</span>
+  <span>
+    <button type="button" class="ghost" id="tocBtn">Índice</button>
+    <button type="button" id="prev">Anterior</button>
+    <button type="button" id="next">Siguiente</button>
+  </span>
+</div>
+<script>
+const TOURS = [{"n": 1, "titulo": "Salkantay SKY Trek 4 days", "slug": "salkantay-trek-4-days", "url": "https://www.perugrandtravel.com/tour/salkantay-trek-4-days/", "categoria": "Alternative Inca Trail Treks", "estilo": "Trekking", "keyword": "Salkantay Trek 4 days", "seo_title": "4-Day Salkantay Sky Camp Trek to Machu Picchu", "seo_score": 75, "clicks": 1, "impr": 3259, "ctr": 0.03, "pos": 51.46, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/salkantay-trek-4-days", "next": "https://next.perugrandtravel.com/tour/salkantay-trek-4-days/"}, {"n": 2, "titulo": "Tour of Maras, Moray & Salineras from Cusco", "slug": "maras-moray-and-the-salineras-full-day", "url": "https://www.perugrandtravel.com/tour/maras-moray-and-the-salineras-full-day/", "categoria": "Day Tours in Cusco", "estilo": "Adrenaline, Traditional", "keyword": "maras salt mines tour", "seo_title": "Maras, Moray & Salt Mines Tour from Cusco", "seo_score": 69, "clicks": 1, "impr": 2816, "ctr": 0.04, "pos": 46.89, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/maras-moray-and-the-salineras-full-day", "next": "https://next.perugrandtravel.com/tour/maras-moray-and-the-salineras-full-day/"}, {"n": 3, "titulo": "Inca Bridge of Q'eswachaka Full Day", "slug": "qeswachaka-bridge-full-day", "url": "https://www.perugrandtravel.com/tour/qeswachaka-bridge-full-day/", "categoria": "Day Tours in Cusco", "estilo": "Culture", "keyword": "q'eswachaka rope bridge tour", "seo_title": "Q’eswachaka Bridge Full-Day Tour from Cusco", "seo_score": 73, "clicks": 1, "impr": 1611, "ctr": 0.06, "pos": 30.18, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/qeswachaka-bridge-full-day", "next": "https://next.perugrandtravel.com/tour/qeswachaka-bridge-full-day/"}, {"n": 4, "titulo": "Sacred Valley + Short Inca Trail 3 days", "slug": "sacred-valley-short-inca-trail-3d", "url": "https://www.perugrandtravel.com/tour/sacred-valley-short-inca-trail-3d/", "categoria": "Inca Trail Treks", "estilo": "Trekking", "keyword": "inca trail 3 days", "seo_title": "3-Day Sacred Valley & Short Inca Trail Tour", "seo_score": 72, "clicks": 1, "impr": 1603, "ctr": 0.06, "pos": 58.84, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/sacred-valley-short-inca-trail-3d", "next": "https://next.perugrandtravel.com/tour/sacred-valley-short-inca-trail-3d/"}, {"n": 5, "titulo": "Incredible Machu Picchu 2D/1N", "slug": "incredible-machu-picchu-2d", "url": "https://www.perugrandtravel.com/tour/incredible-machu-picchu-2d/", "categoria": "Tours in Machu Picchu", "estilo": "Traditional", "keyword": "machu picchu tour from cusco 2 days", "seo_title": "2-Day Sacred Valley & Machu Picchu Tour by Train", "seo_score": 75, "clicks": 1, "impr": 1329, "ctr": 0.08, "pos": 45.54, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/incredible-machu-picchu-2d", "next": "https://next.perugrandtravel.com/tour/incredible-machu-picchu-2d/"}, {"n": 6, "titulo": "Salkantay SKY Trek 5 days", "slug": "the-classic-salkantay-trek-5d", "url": "https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/", "categoria": "Alternative Inca Trail Treks", "estilo": "Trekking", "keyword": "salkantay trek 5 days", "seo_title": "5-Day Salkantay Sky Camp Trek to Machu Picchu", "seo_score": 81, "clicks": 1, "impr": 1218, "ctr": 0.08, "pos": 26.79, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/the-classic-salkantay-trek-5d", "next": "https://next.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/"}, {"n": 7, "titulo": "Corpus Christi in Cusco 4 days", "slug": "cusco-corpus-christi", "url": "https://www.perugrandtravel.com/tour/cusco-corpus-christi/", "categoria": "sin categoría", "estilo": "", "keyword": "Corpus Christi in Cusco", "seo_title": "4-Day Corpus Christi Festival in Cusco, Peru", "seo_score": 80, "clicks": 1, "impr": 1211, "ctr": 0.08, "pos": 33.92, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/cusco-corpus-christi", "next": "https://next.perugrandtravel.com/tour/cusco-corpus-christi/"}, {"n": 8, "titulo": "Machu Picchu Moderate 4D/3N", "slug": "machu-picchu-moderate-4d", "url": "https://www.perugrandtravel.com/tour/machu-picchu-moderate-4d/", "categoria": "Tours in Machu Picchu", "estilo": "Traditional", "keyword": "Sacred Valley and Machu Picchu Tour", "seo_title": "4-Day Machu Picchu Itinerary with Cusco & Sacred Valley", "seo_score": 65, "clicks": 1, "impr": 1209, "ctr": 0.08, "pos": 38.05, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/machu-picchu-moderate-4d", "next": "https://next.perugrandtravel.com/tour/machu-picchu-moderate-4d/"}, {"n": 9, "titulo": "Humantay Lake Hike (Full Day)", "slug": "humantay-lake-full-day", "url": "https://www.perugrandtravel.com/tour/humantay-lake-full-day/", "categoria": "Day Tours in Cusco", "estilo": "Trekking", "keyword": "humantay lake hike", "seo_title": "Humantay Lake Full-Day Tour from Cusco", "seo_score": 76, "clicks": 1, "impr": 1107, "ctr": 0.09, "pos": 67.81, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/humantay-lake-full-day", "next": "https://next.perugrandtravel.com/tour/humantay-lake-full-day/"}, {"n": 10, "titulo": "Cusco Planetarium Experience", "slug": "cusco-planetarium", "url": "https://www.perugrandtravel.com/tour/cusco-planetarium/", "categoria": "sin categoría", "estilo": "", "keyword": "Cusco Planetarium", "seo_title": "Cusco Planetarium Experience - Peru Grand Travel", "seo_score": 76, "clicks": 1, "impr": 784, "ctr": 0.13, "pos": 20.62, "modificado": "2024-10-01", "drupal": "http://147.135.114.64/tour/cusco-planetarium", "next": "https://next.perugrandtravel.com/tour/cusco-planetarium/"}, {"n": 11, "titulo": "Grand Deluxe Cusco & Machu Picchu by Casa Andina hotels 5 days", "slug": "grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days", "url": "https://www.perugrandtravel.com/tour/grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days/", "categoria": "sin categoría", "estilo": "", "keyword": "Casa Andina hotels", "seo_title": "Private Machu Picchu Tour 5 Days with Casa Andina Hotels", "seo_score": 77, "clicks": 1, "impr": 735, "ctr": 0.14, "pos": 37.6, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days", "next": "https://next.perugrandtravel.com/tour/grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days/"}, {"n": 12, "titulo": "Machu Picchu Challenge 8D/7N", "slug": "machu-picchu-challenge-8d", "url": "https://www.perugrandtravel.com/tour/machu-picchu-challenge-8d/", "categoria": "Tours in Machu Picchu", "estilo": "Traditional", "keyword": "machu picchu and rainbow mountain tour", "seo_title": "8-Day Machu Picchu Adventure Itinerary with Cusco", "seo_score": 75, "clicks": 1, "impr": 589, "ctr": 0.17, "pos": 10.13, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/machu-picchu-challenge-8d", "next": "https://next.perugrandtravel.com/tour/machu-picchu-challenge-8d/"}, {"n": 13, "titulo": "Spectacular Cusco 7 days", "slug": "spectacular-cusco-7-days", "url": "https://www.perugrandtravel.com/tour/spectacular-cusco-7-days/", "categoria": "sin categoría", "estilo": "Combined Travel, Traditional", "keyword": "cusco tour", "seo_title": "Cusco 7-Day Itinerary with Sacred Valley & Inca Heritage", "seo_score": 65, "clicks": 1, "impr": 556, "ctr": 0.18, "pos": 24.91, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/spectacular-cusco-7-days", "next": "https://next.perugrandtravel.com/tour/spectacular-cusco-7-days/"}, {"n": 14, "titulo": "Machu Picchu Express 3D/2N", "slug": "machu-picchu-express-3d", "url": "https://www.perugrandtravel.com/tour/machu-picchu-express-3d/", "categoria": "Tours in Machu Picchu", "estilo": "Traditional", "keyword": "machu picchu 3 days", "seo_title": "3-Day Machu Picchu Express Tour from Cusco", "seo_score": 75, "clicks": 1, "impr": 528, "ctr": 0.19, "pos": 29.78, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/machu-picchu-express-3d", "next": "https://next.perugrandtravel.com/tour/machu-picchu-express-3d/"}, {"n": 15, "titulo": "Tour South Valley", "slug": "tour-south-valley-cusco", "url": "https://www.perugrandtravel.com/tour/tour-south-valley-cusco/", "categoria": "sin categoría", "estilo": "", "keyword": "South Valley in cusco", "seo_title": "South Valley in Cusco: Discover Hidden Gems", "seo_score": 74, "clicks": 1, "impr": 374, "ctr": 0.27, "pos": 50.01, "modificado": "2024-10-01", "drupal": "http://147.135.114.64/tour/tour-south-valley-cusco", "next": "https://next.perugrandtravel.com/tour/tour-south-valley-cusco/"}, {"n": 16, "titulo": "Wonder of Peru Coast, Andes and Rainforest 13D/12N", "slug": "wonder-of-peru-coast-andes-and-rainforest-13d", "url": "https://www.perugrandtravel.com/tour/wonder-of-peru-coast-andes-and-rainforest-13d/", "categoria": "Tours in Peru", "estilo": "Combined Travel", "keyword": "peru itinerary 13 days", "seo_title": "13-Day Peru Itinerary with Coast, Andes & Amazon Adventure", "seo_score": 73, "clicks": 1, "impr": 316, "ctr": 0.32, "pos": 34.67, "modificado": "2026-06-03", "drupal": "http://147.135.114.64/tour/wonder-of-peru-coast-andes-and-rainforest-13d", "next": "https://next.perugrandtravel.com/tour/wonder-of-peru-coast-andes-and-rainforest-13d/"}, {"n": 17, "titulo": "Choquequirao Trek 5 days", "slug": "choquequirao-trek-5d", "url": "https://www.perugrandtravel.com/tour/choquequirao-trek-5d/", "categoria": "Alternative Inca Trail Treks", "estilo": "Trekking", "keyword": "choquequirao trek", "seo_title": "5-Day Choquequirao Trek from Cusco", "seo_score": 77, "clicks": 1, "impr": 274, "ctr": 0.36, "pos": 59.69, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/choquequirao-trek-5d", "next": "https://next.perugrandtravel.com/tour/choquequirao-trek-5d/"}, {"n": 18, "titulo": "Grand Deluxe Cusco & Machu Picchu by Inkaterra Hotels 5 days", "slug": "grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days", "url": "https://www.perugrandtravel.com/tour/grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days/", "categoria": "sin categoría", "estilo": "", "keyword": "Inkaterra Hotels", "seo_title": "Private Machu Picchu Tour 5 Days with Inkaterra", "seo_score": 75, "clicks": 1, "impr": 215, "ctr": 0.47, "pos": 38.62, "modificado": "2026-06-04", "drupal": "http://147.135.114.64/tour/grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days", "next": "https://next.perugrandtravel.com/tour/grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days/"}];
+const slides = [...document.querySelectorAll('.slide')];
+let i = 0;
+const toc = document.getElementById('toc');
+const tocList = document.getElementById('tocList');
+slides.forEach((s, idx) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.textContent = s.dataset.title || ('Slide ' + (idx + 1));
+  b.onclick = () => { go(idx); toc.classList.remove('open'); };
+  tocList.appendChild(b);
+});
+document.getElementById('tocBtn').onclick = () => toc.classList.toggle('open');
+function go(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, k) => s.classList.toggle('on', k === i));
+  document.getElementById('pos').textContent = (i + 1) + ' / ' + slides.length;
+  document.getElementById('stageLabel').textContent = slides[i].dataset.title || '';
+  history.replaceState(null, '', '#' + (i + 1));
+}
+document.getElementById('next').onclick = () => go(i + 1);
+document.getElementById('prev').onclick = () => go(i - 1);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); go(i + 1); }
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(i - 1); }
+  if (e.key === 'Home') go(0);
+  if (e.key === 'End') go(slides.length - 1);
+  if (e.key === 'Escape') toc.classList.remove('open');
+});
+let sortKey = 'impr', sortDir = -1, filterQ = '';
+const body = document.getElementById('toursBody');
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function renderTours() {
+  let rows = TOURS.slice();
+  if (filterQ) {
+    const q = filterQ.toLowerCase();
+    rows = rows.filter(t => (t.titulo + t.slug + t.keyword + t.categoria).toLowerCase().includes(q));
+  }
+  rows.sort((a, b) => {
+    const av = a[sortKey], bv = b[sortKey];
+    if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * sortDir;
+    return String(av).localeCompare(String(bv), 'es') * sortDir;
+  });
+  document.getElementById('tourCount').textContent = rows.length + ' filas';
+  body.innerHTML = rows.map(t => {
+    const hl = t.slug === 'the-classic-salkantay-trek-5d' ? ' class="hl"' : '';
+    return `<tr${hl}>
+      <td class="numcell">${t.n}</td>
+      <td>${esc(t.titulo)}</td>
+      <td><code>${esc(t.slug)}</code></td>
+      <td>${esc(t.keyword)}</td>
+      <td class="numcell">${t.impr.toLocaleString('es')}</td>
+      <td class="numcell">${t.clicks}</td>
+      <td class="numcell">${t.ctr}</td>
+      <td class="numcell">${t.pos}</td>
+      <td class="numcell">${t.seo_score}</td>
+      <td><a href="${t.url}" target="_blank" rel="noopener">WP</a>
+          <a href="${t.drupal}" target="_blank" rel="noopener">DR</a>
+          <a href="${t.next}" target="_blank" rel="noopener">NX</a></td>
+    </tr>`;
+  }).join('');
+  document.querySelectorAll('#toursTable th[data-k]').forEach(th => {
+    th.classList.toggle('sorted', th.dataset.k === sortKey);
+  });
+}
+document.querySelectorAll('#toursTable th[data-k]').forEach(th => {
+  th.addEventListener('click', () => {
+    const k = th.dataset.k;
+    if (sortKey === k) sortDir *= -1;
+    else { sortKey = k; sortDir = (k === 'titulo' || k === 'slug' || k === 'keyword') ? 1 : -1; }
+    renderTours();
+  });
+});
+document.getElementById('tourFilter').addEventListener('input', e => { filterQ = e.target.value.trim(); renderTours(); });
+document.getElementById('tourPreset').addEventListener('change', e => {
+  const v = e.target.value; if (!v) return;
+  sortKey = v; sortDir = v === 'pos' ? 1 : -1; renderTours();
+});
+renderTours();
+const hash = parseInt(location.hash.replace('#',''), 10);
+go(hash >= 1 && hash <= slides.length ? hash - 1 : 0);
+</script>
+</body>
+</html>

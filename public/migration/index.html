@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Jairo · Q'eswachaka · migración SEO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Andada+Pro:wght@500;700&family=Schibsted+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+:root{--ink:#122a66;--blue:#193a8a;--orange:#e87722;--paper:#eef1f6;--line:#b8c2d0;--muted:#3d4a5c;--bad:#b42318;--ok:#176b4a;--card:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);font-family:"Andada Pro",Palatino,serif}
+.slide{display:none;min-height:100%;height:100%;padding:2vh 2.2vw 5.5vh;flex-direction:column;max-width:100%}
+.slide.on{display:flex}
+.kicker{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(.9rem,1.4vw,1.05rem);font-weight:700;color:var(--orange);margin:0 0 .25rem}
+h1{font-size:clamp(2rem,4.2vw,3.35rem);font-weight:700;line-height:1.08;margin:0 0 .45rem;max-width:100%}
+p,li{font-size:clamp(1.15rem,1.85vw,1.45rem);line-height:1.32;margin:.2em 0}
+.grow{flex:1;display:flex;flex-direction:column;min-height:0;width:100%}
+.cols{display:grid;grid-template-columns:1.15fr .95fr .9fr;gap:1rem;flex:1;min-height:0;width:100%;align-items:stretch}
+.cols.two{grid-template-columns:1.15fr .95fr}
+.shot{border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;min-height:0;overflow:hidden;height:100%}
+.shot img{width:100%;flex:1;object-fit:cover;object-position:top;min-height:52vh;height:100%}
+.shot .cap{font-family:"Schibsted Grotesk",sans-serif;font-size:.95rem;padding:.55rem .7rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:.4rem;align-items:center;flex-wrap:wrap}
+a{color:var(--blue);font-weight:700}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.5rem;flex:1}
+.num{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(2.6rem,6vw,4.2rem);font-weight:700;line-height:.9;color:var(--blue);background:var(--card);border:1px solid var(--line);padding:1.2rem 1.3rem;display:flex;flex-direction:column;justify-content:center}
+.num span{display:block;font-family:"Andada Pro",serif;font-size:clamp(1.05rem,1.5vw,1.25rem);font-weight:500;color:var(--muted);margin-top:.55rem;line-height:1.25;max-width:none}
+.num.ok{color:var(--ok)}
+table{width:100%;border-collapse:collapse;font-size:clamp(1.1rem,1.65vw,1.35rem);flex:1}
+th,td{text-align:left;padding:.65rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Schibsted Grotesk",sans-serif;font-size:.85rem;color:var(--orange)}
+ul{margin:.15rem 0;padding-left:1.2rem;flex:1}
+ul.two-col{columns:2;column-gap:2rem}
+ul.two-col li{break-inside:avoid;margin:.45em 0;font-size:clamp(1.1rem,1.7vw,1.35rem)}
+.links{display:flex;flex-wrap:wrap;gap:.55rem 1rem;margin-top:auto;padding-top:.6rem;font-family:"Schibsted Grotesk",sans-serif;font-size:1rem}
+.chip{display:inline-block;font-family:"Schibsted Grotesk",sans-serif;font-size:.85rem;padding:.25rem .55rem;border:1px solid var(--line);background:#fff}
+.panel{display:flex;flex-direction:column;justify-content:center;gap:.65rem;padding:1rem 1.15rem;background:var(--card);border:1px solid var(--line);height:100%;min-height:0}
+.panel a{font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.4}
+.bar{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.45rem .9rem;background:#fff;border-top:1px solid var(--line);font-family:"Schibsted Grotesk",sans-serif;font-size:.78rem;color:var(--muted);z-index:5;gap:.5rem;flex-wrap:wrap}
+.bar button{background:var(--blue);color:#fff;border:0;padding:.4rem .85rem;cursor:pointer;font:inherit;font-size:.85rem}
+.bar a{font-size:.8rem}
+@media(max-width:900px){.cols,.cols.two,.nums,ul.two-col{grid-template-columns:1fr;columns:1}.shot img{min-height:28vh}}
+@media print{.bar{display:none}.slide{display:flex!important;min-height:100vh;page-break-after:always}}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<section class="slide on">
+  <p class="kicker">1 / 7 · Jairo · bloque 3</p>
+  <h1>Bloque 3 · 18 tours en Drupal</h1>
+  <div class="grow">
+    <div class="nums">
+      <div class="num">18/18<span>alias /tour/slug · HTTP 200</span></div>
+      <div class="num">US$ 90<span>Q'eswachaka Full Day</span></div>
+      <div class="num">1.611<span>impr. GSC · pos 30,2</span></div>
+    </div>
+    <p style="margin-top:1rem">Ejemplo: <strong>Inca Bridge of Q'eswachaka Full Day</strong>. WordPress, Drupal, next. (EN / ES / PT-BR) y hallazgos del lote.</p>
+  </div>
+  <div class="links">
+    <a href="/migration/presentacion-4sep-jairo-qeswachaka.pdf" target="_blank" rel="noopener">Descargar PDF</a>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">2 / 7 · Antes · WordPress</p>
+  <h1>Q'eswachaka en www</h1>
+  <div class="grow cols two">
+    <div class="shot">
+      <img src="/migration/capturas/20-wp-qeswachaka.png" alt="WP Qeswachaka" />
+      <div class="cap"><span>www EN</span><a href="https://www.perugrandtravel.com/tour/qeswachaka-bridge-full-day/" target="_blank" rel="noopener">Abrir ↗</a></div>
+    </div>
+    <div>
+      <table>
+        <tr><th>Había</th><th>Problema</th></tr>
+        <tr><td>Title / meta / tabs</td><td>HTML de page builder ruidoso</td></tr>
+        <tr><td>~196 KB HTML · 51 imgs</td><td>Alt vacíos · sin GEO meta</td></tr>
+        <tr><td>JSON-LD parcial</td><td>Tabs incompletos (what to bring)</td></tr>
+        <tr><td>Galería mezclada</td><td>Promos / thumbs de otros tours</td></tr>
+      </table>
+      <p style="margin-top:.8rem">GSC: 1 clic · 1.611 impr. · pos 30,2</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">3 / 7 · Después · Drupal staging</p>
+  <h1>Misma ficha, migrada y limpia</h1>
+  <div class="grow cols two">
+    <div class="shot">
+      <img src="/migration/capturas/21-drupal-qeswachaka.png" alt="Drupal Qeswachaka" />
+      <div class="cap"><span>staging</span><a href="http://147.135.114.64/tour/qeswachaka-bridge-full-day" target="_blank" rel="noopener">Abrir ↗</a></div>
+    </div>
+    <div>
+      <table>
+        <tr><th>Hecho en Drupal</th><th>Detalle</th></tr>
+        <tr><td>Alias</td><td>/tour/qeswachaka-bridge-full-day</td></tr>
+        <tr><td>Contenido</td><td>HTML limpio · 5 tabs · badges Overview</td></tr>
+        <tr><td>Media</td><td>Hero + galería del puente</td></tr>
+        <tr><td>GEO</td><td>placename / region / ICBM</td></tr>
+        <tr><td>Precio</td><td>US$ 90 verificado</td></tr>
+      </table>
+      <p style="margin-top:.6rem">También: <a href="http://147.135.114.64/tour/humantay-lake-full-day" target="_blank" rel="noopener">Humantay</a> · <a href="http://147.135.114.64/tour/machu-picchu-challenge-8d" target="_blank" rel="noopener">Challenge 8D</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">4 / 7 · Optimizado en next. · EN / ES / PT-BR</p>
+  <h1>Misma ficha, tres idiomas</h1>
+  <div class="grow">
+    <div class="cols">
+      <div class="shot">
+        <img src="/migration/capturas/22-next-qeswachaka.png" alt="next EN" />
+        <div class="cap"><span>EN</span><a href="https://next.perugrandtravel.com/tour/qeswachaka-bridge-full-day/" target="_blank" rel="noopener">Abrir ↗</a></div>
+      </div>
+      <div class="panel">
+        <p><strong>Qué se optimizó en next.</strong></p>
+        <ul>
+          <li>Copy limpio + FAQ + schema</li>
+          <li>Galería 5 fotos WebP + ALT</li>
+          <li>Ficha: duración, altitud, temporada</li>
+          <li>Includes/excludes corregidos</li>
+          <li>Related tours</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <p class="chip">Links live</p>
+        <a href="https://next.perugrandtravel.com/tour/qeswachaka-bridge-full-day/" target="_blank" rel="noopener">EN · next.</a>
+        <a href="https://next.perugrandtravel.com/es/tour/qeswachaka-bridge-full-day/" target="_blank" rel="noopener">ES · español</a>
+        <a href="https://next.perugrandtravel.com/pt/tour/qeswachaka-bridge-full-day/" target="_blank" rel="noopener">PT-BR · português</a>
+        <a href="http://147.135.114.64/tour/qeswachaka-bridge-full-day" target="_blank" rel="noopener">Drupal staging</a>
+        <a href="https://www.perugrandtravel.com/tour/qeswachaka-bridge-full-day/" target="_blank" rel="noopener">WP www</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">5 / 7 · Hallazgos del lote (18 tours)</p>
+  <h1>Problemas y deuda más allá del puente</h1>
+  <div class="grow">
+    <ul class="two-col">
+      <li>HTML de page builder ruidoso en origen WP.</li>
+      <li>Emojis / listas “look IA” en varios tours.</li>
+      <li>Tabs vacíos: Planetarium, Corpus, Wonder, etc.</li>
+      <li>Entities rotas / tipografía rara en títulos.</li>
+      <li>Leak CSS en datos (Humantay Duration = código).</li>
+      <li>Galerías con promos y thumbs irrelevantes.</li>
+      <li>Sin GEO meta en WP (muestras auditadas).</li>
+      <li>51–94 imágenes por página en WP; muchos alt vacíos.</li>
+      <li>HTML WP 196–327 KB; Drupal staging aún más pesado.</li>
+      <li>0 tours del bloque en top 10 GSC (baseline).</li>
+      <li>Canibalización keywords en el Sheet del grupo.</li>
+      <li>Drupal: flood control 300 s entre saves.</li>
+      <li>Media Library frágil; Pathauto hay que forzar.</li>
+      <li>JSON-LD / og:image aún débiles en staging.</li>
+      <li>Producto basura parcial #68 en catálogo staging.</li>
+      <li>Media floja en fichas aún no pulidas del lote.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">6 / 7 · Próximos pasos</p>
+  <h1>Qué sigue en el lote</h1>
+  <div class="grow">
+    <ul>
+      <li><strong>Q'eswachaka Drupal:</strong> What to Bring completo; schema/og cuando el theme lo permita.</li>
+      <li><strong>Resto de los 18:</strong> mismo estándar de tabs, media y GEO.</li>
+      <li><strong>Blogs bloque 4:</strong> Things MP, Circuit 3, Museums; 301 categoría → limpia.</li>
+      <li><strong>Cutover:</strong> DNS www cuando el checklist esté en verde.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">7 / 7 · Entregables</p>
+  <h1>Archivos del lote</h1>
+  <div class="grow">
+    <table>
+      <tr><th>Archivo</th><th>Qué es</th><th>Abrir</th></tr>
+      <tr>
+        <td>jairo-migracion-maestro.csv</td>
+        <td>Lista del bloque: slug, title, meta, estado en Drupal.</td>
+        <td><a href="/migration/entregables/jairo-migracion-maestro.csv" target="_blank">Abrir</a></td>
+      </tr>
+      <tr>
+        <td>TOURS-SEO-CLIPBOARD.md</td>
+        <td>Titles y metas listos para pegar en Metatag.</td>
+        <td><a href="/migration/entregables/TOURS-SEO-CLIPBOARD.md" target="_blank">Abrir</a></td>
+      </tr>
+      <tr>
+        <td>redirects-blog-301.csv</td>
+        <td>Redirecciones blog viejo (/cusco/…) → URL limpia.</td>
+        <td><a href="/migration/entregables/redirects-blog-301.csv" target="_blank">Abrir</a></td>
+      </tr>
+      <tr>
+        <td>MANUAL-MEDIOS-SEO-GEO.md</td>
+        <td>Reglas de fotos/video para no romper velocidad.</td>
+        <td><a href="/migration/entregables/MANUAL-MEDIOS-SEO-GEO.md" target="_blank">Abrir</a></td>
+      </tr>
+    </table>
+  </div>
+  <div class="links">
+    <a href="https://next.perugrandtravel.com/admin/" target="_blank" rel="noopener">CMS /admin</a>
+    <a href="/migration/presentacion-4sep-jairo-qeswachaka.pdf" target="_blank" rel="noopener">PDF</a>
+  </div>
+</section>
+
+</div>
+<div class="bar">
+  <span id="pos">1 / 7</span>
+  <span>← → · F11 · HTML (links vivos)</span>
+  <a href="/migration/presentacion-4sep-jairo-qeswachaka.pdf" target="_blank" rel="noopener">PDF</a>
+  <span>
+    <button type="button" id="prev">Anterior</button>
+    <button type="button" id="next">Siguiente</button>
+  </span>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')]; let i=0;
+function go(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('pos').textContent=(i+1)+' / '+slides.length;history.replaceState(null,'','#'+(i+1));}
+document.getElementById('next').onclick=()=>go(i+1);
+document.getElementById('prev').onclick=()=>go(i-1);
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();go(i+1);}
+  if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+});
+const h=parseInt(location.hash.replace('#',''),10); go(h>=1&&h<=slides.length?h-1:0);
+</script>
+</body>
+</html>

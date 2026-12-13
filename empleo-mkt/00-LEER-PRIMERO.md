@@ -4,12 +4,12 @@
 **Vacante:** Asistente de Marketing · Clínica Peruano Suiza · S/2.000 · presencial · Cusco.  
 **Postulación:** Computrabajo + correo `potencialhumano@cps.com.pe` + WhatsApp RR.HH. `914 981 164` + visita a Av. Infancia 443, Wanchaq.
 
-## Qué lleva Shantall a la entrevista (impreso)
+## Entrevista: miércoles 26 ago 2026 · 11:00 · Infancia 443
 
-1. **One-pager** — `05-ONE-PAGER.html` (abrir en Chrome → Imprimir → A4). Es la hoja que se entrega.
-2. **CV de una página** — `CV_Shantall_Zarai_Ascue_Valdez_CPS.pdf`.
-3. **Tarjeta de bolsillo** — `06-TARJETA-BOLSILLO.md` (en el celular, en el taxi).
-4. **Tres piezas de muestra** (en el celular o impresas): ver bloque “3 formatos” en el one-pager. Si hay tiempo, armarlas en Canva hoy.
+1. **Diagnóstico para entregar** — `07-DIAGNOSTICO-IMPRIMIR.html` (Chrome → Imprimir → A4, 2 páginas) ×2.
+2. **CV** — `CV_Shantall_Zarai_Ascue_Valdez_CPS.pdf` ×2.
+3. **Guía de hoy (solo ella, celular)** — `08-GUIA-ENTREVISTA-HOY.md`.
+4. Certificado RENIEC + copia (DNI en trámite).
 
 El CV PDF ya está generado: `CV_Shantall_Zarai_Ascue_Valdez_CPS.pdf`. Completar inglés y correo a mano si hace falta. El one-pager se imprime abriendo `05-ONE-PAGER.html` en Chrome → Imprimir → A4.
 

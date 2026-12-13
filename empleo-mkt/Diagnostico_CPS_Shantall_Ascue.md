@@ -1,138 +1,142 @@
-**PROPUESTA PARA CLÍNICA PERUANO SUIZA**
+# Diagnóstico de comunicación digital
+## Clínica Peruano Suiza · plan de los primeros 90 días
 
-**Diagnóstico de comunicación digital**
+**Shantall Zarai Ascue Valdez** · Postulante a Asistente de Marketing  
+Bachiller en Ciencias de la Comunicación (UNSAAC) · +51 990 551 461 · shan.asdez@gmail.com · linkedin.com/in/shantallzarai  
+Datos públicos al 24 de agosto de 2026. Las cifras de redes se confirman el día de la reunión.
 
-y plan de trabajo para los primeros 90 días
+---
 
-**Shantall Zarai Ascue Valdez**   ·   Postulante al puesto de Asistente de Marketing
+## Por qué les entrego este documento
 
-Bachiller en Ciencias de la Comunicación (UNSAAC)  ·  \+51 990 551 461  ·  shan.asdez@gmail.com
+Junto con el CV quise mostrar cómo trabajo. Revisé la comunicación pública de la clínica (web, Instagram, Facebook, LinkedIn y Google) y armé este diagnóstico con lo que encontré y lo que haría desde el primer mes.
 
-**POR QUÉ LE ENTREGO ESTE DOCUMENTO**
+Aclaro dos cosas por respeto al equipo que ya está ahí: todo sale de fuentes públicas, y es probable que varias de estas cosas ya estén en proceso o respondan a decisiones que desde afuera no se ven. No pretendo corregir a nadie. Lo dejo como muestra de trabajo y como punto de partida para conversar.
 
-Junto con mi CV quise mostrarles algo más útil que una lista de programas que manejo: cómo trabajo. Revisé la comunicación pública de la Clínica Peruano Suiza (sitio web, Instagram, Facebook, LinkedIn y reseñas de Google) y preparé este diagnóstico con lo que encontré y lo que haría desde el primer mes.
+---
 
-Aclaro dos cosas por respeto al equipo que ya está trabajando ahí: todo lo que menciono proviene de fuentes públicas, y es probable que varias de estas cosas ya estén en proceso de arreglarse o respondan a decisiones que desde afuera no puedo ver. No pretendo corregir a nadie. Lo presento como muestra de trabajo y como punto de partida para conversar.
+## Lo que revisé
 
-**LO QUE REVISÉ**
+- Sitio cps.com.pe: portada, especialidades, sedes, blog, convenios y enlaces.
+- Instagram **@cpsperuanosuiza** (la de la web) y **@clinicaperuanosuiza**.
+- Facebook Clínica Peruano Suiza CPS Hospital Privado.
+- LinkedIn linkedin.com/company/grupo-peruano-suiza.
+- Reseñas públicas de Google (alrededor de 4,8; más de mil opiniones).
+- Las cuatro sedes: Infancia (Wanchaq), Quispicanchis (San Sebastián), Urubamba y Machupicchu (Aguas Calientes).
 
-* Sitio web cps.com.pe: portada, especialidades, sedes, blog, pie de página y enlaces internos.
+---
 
-* Instagram @cpsperuanosuiza y Facebook (Clínica Peruano Suiza CPS Hospital Privado).
+## El patrón
 
-* Páginas de empresa en LinkedIn.
+Tienen la reputación médica más sólida de Cusco en Google y una comunidad digital partida. El contenido existe; la marca no está unificada; las reseñas casi no se usan en redes.
 
-* Reseñas públicas en Google (1749 opiniones, calificación de 4.8 estrellas).
+| Canal | Dato público | Qué implica |
+|---|---|---|
+| @cpsperuanosuiza | 282 seguidores · 973 publicaciones · link a cps.com.pe | Alto volumen, bajo crecimiento. |
+| @clinicaperuanosuiza | 546 seguidores · 55 publicaciones · última pieza visible ~nov 2022 | Más comunidad que la cuenta activa. Bio de una sola sede. Link a clinicaperuanosuiza.com. |
+| Facebook | 3.400 seguidores · 3 opiniones | Ahí está el paciente local. |
+| Google | ~4,8 · +1.000 reseñas · una segunda ficha en 3,9 | El paciente elige clínica aquí. La ficha principal junta varias direcciones. |
 
-* Convenios con aseguradoras nacionales e internacionales listados en su web.
+---
 
-* Las cuatro sedes: Infancia (Wanchaq), Quispicanchis (San Sebastián), Urubamba y Machupicchu (Aguas Calientes).
+## Hallazgos y qué haría con cada uno
 
-**HALLAZGOS Y QUÉ HARÍA CON CADA UNO**
+### 1. La marca está partida en Instagram
 
-**1\. El blog de salud envía el tráfico a otras instituciones**
+**Qué observé.** Quien busca “clínica peruano suiza” ve dos cuentas, dos logos, dos historias. La que ya no se publica tiene más seguidores que la que sí se publica.
 
-**Qué observé:**  Los artículos publicados en la sección “Blog de Salud” no abren contenido de la clínica. Cada botón lleva a sitios de terceros: un hospital de España, una clínica de México, una web de cardiología, una marca de vitaminas y una universidad de Chile.
+**Por qué importa.** No es un problema de creatividad. Es gestión de marca. 973 piezas no están convirtiendo en comunidad.
 
-**Por qué importa:**  Cuando una familia cusqueña busca en Google “chequeo médico anual” o “síntomas de tiroides”, ese contenido posiciona a esas instituciones y no a la Clínica Peruano Suiza. Se está regalando el activo más barato que tiene una clínica: la autoridad médica de sus propios especialistas.
+**Qué haría.** Dejar **@cpsperuanosuiza** como oficial (es la de la web). En la cuenta antigua: un aviso claro de “nos encontramos en @cpsperuanosuiza” durante unos 60 días, y recién después pedir el cierre o el marcado. Los 546 no se borran: se migran.
 
-**Qué haría:**  Un calendario de un artículo por semana escrito con los especialistas de la casa. Yo entrevisto al médico veinte minutos, redacto, edito y publico. Cada artículo responde a una búsqueda real de pacientes de Cusco y cierra con un botón de reserva de cita. Es exactamente el trabajo que hacía como reportera: sacarle a un especialista lo que sabe y traducirlo a lenguaje claro.
+### 2. Más de mil reseñas que casi no aparecen en redes
 
-**2\. El equipo médico aparece con nombres que no corresponden al staff real**
+**Qué observé.** Google ya hizo el trabajo más difícil: prueba social verificable. En Facebook hay 3.400 seguidores y 3 opiniones. Ese material no está en el feed.
 
-**Qué observé:**  La sección “Nuestro Equipo Médico” muestra fichas con nombres genéricos y una de ellas aparece únicamente como “Dr.”, sin nombre.
+**Por qué importa.** Ninguna pieza nueva convence tanto como el testimonio de un vecino o de un visitante que ya los eligió.
 
-**Por qué importa:**  En salud el paciente no elige una institución, elige un médico. Con más de mil reseñas de cinco estrellas, los nombres reales de los especialistas son el activo de marketing más fuerte que tienen y hoy no está a la vista. Además, un visitante atento nota el detalle y eso resta confianza justo en la página donde debía ganarse.
+**Qué haría.** Convertir reseñas públicas destacadas en carruseles y videos cortos, sin foto del autor si no hay permiso. Pedido de reseña al alta, cuando el paciente está agradecido, con consentimiento escrito si se va a grabar.
 
-**Qué haría:**  Fichas reales: fotografía profesional, especialidad, número de colegiatura y un video vertical de treinta segundos donde cada médico responde la duda más frecuente de su consulta. Ese material sirve para la web, para Instagram y para Google. La fotografía la puedo hacer yo.
+### 3. Un mismo feed habla a dos públicos distintos
 
-**3\. Los logos de aseguradoras se cargan desde el servidor de otra clínica**
+**Qué observé.** La clínica atiende al cusqueño (parto, EPS, ocupacional, especialidades) y al visitante (altura, seguro de viaje, Urubamba y Aguas Calientes). Hoy el feed se lee sobre todo como equipamiento y convenios.
 
-**Qué observé:**  Varias imágenes de la sección de convenios se cargan desde el sitio de una clínica de Lima y otras desde miniaturas de resultados de búsqueda.
+**Por qué importa.** El diferenciador que ya escriben los pacientes es acompañamiento, velocidad e idioma. Eso no se ve.
 
-**Por qué importa:**  Si ese sitio cambia o borra las imágenes, la sección de convenios de la Clínica Peruano Suiza queda rota. Y los convenios son una de las razones principales por las que un paciente asegurado decide atenderse aquí.
+**Qué haría.** Un calendario con cuatro pilares: prueba social, educación, equipo y servicios. Dulce Espera (precio y cuotas ya están en la web) para el público local. Una pista breve de altura —cuándo consultar, no diagnóstico— para el visitante. Contenido en inglés, más adelante, revisado; no como promesa del día 1.
 
-**Qué haría:**  Solicitar a cada aseguradora su manual de marca, alojar los logos en el servidor propio y armar una guía interna para que todas las piezas usen las versiones autorizadas.
+### 4. Google Maps no está ordenado por sede
 
-**4\. Hay secciones anunciadas que todavía no existen**
+**Qué observé.** Una ficha principal junta varias direcciones. Hay una ficha gemela con nota más baja.
 
-**Qué observé:**  “Trabaja con Nosotros”, “Planes de Salud” y “Preguntas Frecuentes” no llevan a ninguna página. El Plan Kumpa se presenta con tres beneficios que dicen “Próximamente” y un botón que no abre nada.
+**Por qué importa.** El paciente busca “cerca de mí”. Cuatro sedes deberían ser cuatro fichas, cada una con su horario real (Infancia y Quispicanchis 24 h; Urubamba y Machupicchu, lunes a sábado).
 
-**Por qué importa:**  Un plan de salud anunciado sin contenido genera la duda contraria a la que buscaba. Y “Trabaja con Nosotros” vacío significa que cada convocatoria depende enteramente de portales externos, cuando la clínica ya tiene reputación suficiente para atraer postulantes por su cuenta.
+**Qué haría.** Inventario NAP (nombre, dirección, teléfono, web, horario) y pedir, con administración, una ficha por sede y la fusión o baja de la duplicada.
 
-**Qué haría:**  En orden: publicar Preguntas Frecuentes (que además descarga trabajo del WhatsApp de admisión), armar la página de Trabaja con Nosotros con testimonios del personal, y dejar el Plan Kumpa oculto hasta tener los beneficios definidos.
+### 5. El sitio ya tiene lo importante; falta consistencia
 
-**5\. El paciente internacional no tiene contenido en su idioma**
+**Qué observé, sin entrar a rediseñar nada el día 1:**
 
-**Qué observé:**  La clínica tiene sedes en Urubamba y en Aguas Calientes, a los pies de Machu Picchu, y convenios con aseguradoras de viaje internacionales como Universal Assistance, Europ Assistance, Euro Center, Allianz, Hanse Merkur y World Travel Assist. Sin embargo, toda la comunicación pública está en español.
+- El blog “Leer artículo” abre sitios de otras instituciones (España, México, una marca de vitaminas, una universidad de Chile). El tráfico de búsqueda no se queda aquí.
+- Algunas fichas de “Nuestro equipo” aún tienen nombres genéricos de plantilla, y una aparece solo como “Dr.”
+- Varios logos de convenios se cargan desde servidores externos: si esos sitios cambian, la sección se rompe.
+- “Reservar cita” aún no cierra la cita. Plan Kumpa sigue en “próximamente”.
 
-**Por qué importa:**  Ese es el paciente de mayor valor y el que llega más asustado: alguien que se descompensa por la altura o sufre un accidente en pleno viaje, en un país que no conoce y en un idioma que no habla. Hoy, cuando busca en inglés, no encuentra a la clínica. Esta es, en mi opinión, la oportunidad más grande que tienen sin explotar.
+**Qué haría.** No prometo en redes una reserva web que todavía no existe. Inventario de enlaces y de fichas, con autorización de cada médico antes de publicar nombre o especialidad. Alojamiento propio de logos. Blog: un artículo al mes, entrevistando al especialista de la casa, con botón de WhatsApp. Preguntas frecuentes que sí existan, para descargar al WhatsApp de admisión. Kumpa, oculto hasta tener beneficios definidos.
 
-**Qué haría:**  Una línea de contenido en inglés enfocada en lo que ese viajero realmente busca: mal de altura, emergencias cerca de Machu Picchu, cómo usar el seguro de viaje en Cusco, qué hacer antes de subir. Publicarlo en la web y en Instagram, y coordinar con hoteles, agencias y operadores turísticos de Urubamba y Aguas Calientes para que sepan a dónde derivar. Manejo inglés y he trabajado creando contenido para audiencia internacional.
+### 6. El 3 de septiembre es una historia lista
 
-**6\. Existen dos páginas de empresa en LinkedIn**
+La clínica atendió a su primera paciente, Sara, el 3 de septiembre de 2007. Esa historia está en la web y casi no se ha convertido en contenido. Si el ingreso es esta semana, puedo armar una pieza institucional de aniversario. Si el onboarding es después, queda para el 20.
 
-**Qué observé:**  Hay dos perfiles institucionales distintos en LinkedIn, cada uno con seguidores y datos propios.
+---
 
-**Por qué importa:**  Divide la audiencia y hace que ninguno de los dos crezca. LinkedIn es donde se atrae personal médico calificado, que en Cusco es escaso y disputado.
+## Plan para los primeros 90 días
 
-**Qué haría:**  Unificar en un solo perfil y usarlo para marca empleadora: presentación de nuevos especialistas, equipamiento, cultura interna y convocatorias.
+Orden: primero ordenar canales; después contenido que se puede medir. Tono de clínica, no de tienda.
 
-**7\. Más de mil reseñas de cinco estrellas que no se están usando**
+| Periodo | Qué haría |
+|---|---|
+| **Días 1–30** | Inventario de cuentas y accesos (editor, no dueño). Propuesta de unificación de Instagram. WhatsApp 989 316 622 en la bio. Calendario mensual y banco de fotos de sede (sin pacientes). Protocolo de consentimiento con Calidad. Pieza de aniversario solo si el timing lo permite. Primer reporte semanal de una página. |
+| **Días 31–60** | Serie de reseñas → contenido. “Conoce a tu especialista” con CMP visible. Campaña Dulce Espera (precio y cuotas reales). Pedido sistemático de reseña al alta. Corregir enlaces del blog y logos en coordinación con quien administre la web. Primer reporte mensual: alcance, mensajes a WhatsApp, reseñas nuevas, piezas vs. plan. |
+| **Días 61–90** | Pista visitante (altura + seguro de viaje), con revisión. Apoyo comercial según prioridad de gerencia (Dulce Espera / EPS / ocupacional). Propuesta de plan del trimestre siguiente con tres números: cuenta unificada, mensajes a WhatsApp desde redes, reseñas nuevas. |
 
-**Qué observé:**  La clínica tiene una reputación excepcional en Google, pero esos testimonios no aparecen ni en la web ni en las redes.
+No rediseño la web el día 1. No borro la cuenta antigua el día 1. No prometo viralidad ni un número de seguidores.
 
-**Por qué importa:**  Es prueba social ya ganada, gratuita y verificable. Ninguna pieza publicitaria convence tanto como el testimonio de un vecino.
+---
 
-**Qué haría:**  Convertir reseñas destacadas en piezas gráficas y en videos cortos con pacientes que acepten grabar, siempre con consentimiento firmado. Además, implementar un pedido sistemático de reseña al momento del alta, que es cuando el paciente está más agradecido.
+## Cómo mediría mi propio trabajo
 
-**8\. El aniversario de la clínica está a la vuelta de la esquina**
+Prefiero que me evalúen con números, no con impresiones:
 
-**Qué observé:**  La clínica atendió a su primera paciente, Sara, el 3 de septiembre de 2007\. Esa historia está en la web pero no se ha convertido en contenido.
+- Mensajes y consultas a WhatsApp con origen en redes.
+- Reseñas nuevas en Google (cantidad y nota).
+- Piezas publicadas contra el calendario.
+- Unificación de la cuenta oficial de Instagram (migración, no vanidad).
+- Alcance e interacción, como dato secundario.
 
-**Por qué importa:**  Es la mejor historia de marca que tienen y llega una fecha exacta para contarla. Una clínica que recuerda el nombre de su primera paciente comunica precisamente lo que dice su lema: “Siempre cercana, siempre contigo”.
+Los likes no llenan una sala de espera.
 
-**Qué haría:**  Una campaña de aniversario construida alrededor de Sara y de las familias que han pasado por la clínica en estos años: testimonios, antes y después de la infraestructura, y el equipo contando qué los mantiene ahí. Es una campaña de bajo costo y alto impacto emocional, y la fecha ya está encima.
+---
 
-**PLAN PARA LOS PRIMEROS 90 DÍAS**
+## Criterio de salud
 
-Ordenado de menor a mayor esfuerzo, priorizando lo que da resultado rápido sin comprometer el tono institucional que exige una clínica.
+En salud no se improvisa. No se promete resultado médico. Testimonio de paciente solo con consentimiento escrito específico para publicidad (el del acto médico no cubre Instagram). Especialidad que se publique, verificada en el Colegio Médico. Cifras clínicas, solo con médico de la casa. Menores: no. Quirófano: no.
 
-| Días 1–30 | Escuchar: reunirme con admisión, enfermería y jefaturas para entender qué pregunta más el paciente. Auditar y ordenar los accesos, contraseñas y activos digitales existentes. Construir el calendario editorial mensual y el banco de contenidos. Publicar Preguntas Frecuentes y corregir los enlaces vacíos de la web. Lanzar la campaña de aniversario del 3 de septiembre. Definir el protocolo de aprobación de piezas con dirección médica. |
-| :---- | :---- |
-| **Días 31–60** | Fichas reales del staff médico: fotografía, datos y primeros videos verticales. Arrancar el blog propio con dos artículos por semana escritos con especialistas. Unificar LinkedIn y activar la línea de marca empleadora. Sistematizar el pedido de reseñas al alta y empezar a publicar testimonios. Alojar los logos de aseguradoras en servidor propio. Primer reporte mensual con métricas de alcance, interacción y consultas recibidas. |
-| **Días 61–90** | Lanzar la línea de contenido en inglés para el paciente internacional. Acercamiento a hoteles, agencias y operadores en Urubamba y Aguas Calientes. Campaña por especialidad según estacionalidad y capacidad instalada. Piezas de apoyo comercial para el Plan Dulce Espera. Manual de marca interno: tono, colores, tipografía y uso del logo. Propuesta de plan anual con presupuesto y metas medibles. |
+---
 
-**CÓMO MEDIRÍA MI PROPIO TRABAJO**
+## Por qué encajo en este puesto
 
-Prefiero que me evalúen con números y no con impresiones. Estos son los indicadores que reportaría cada mes:
+Vengo de comunicación institucional pública. En la Biblioteca Municipal del Cusco manejé fotografía oficial, redes, protocolo y eventos de una institución del Estado: cada publicación pasa por autorizaciones y el tono equivocado tiene consecuencias. Ese rigor es el mismo que pide una clínica.
 
-* Consultas y reservas de cita generadas desde canales digitales.
+Fui reportera y locutora en Exitosa Noticias (TV y radio). Sé entrevistar a un especialista, estar frente a cámara y cerrar con plazo. Puedo cubrir una actividad institucional y no solo editar la pieza.
 
-* Cantidad y calificación de reseñas nuevas en Google.
+Como cofundadora y CMO de ADIS hago estrategia de marca y contenido para negocios reales de la región: posicionamiento, calendario, piezas y reporte, con presupuesto ajustado.
 
-* Alcance, interacción y crecimiento de seguidores por sede y por especialidad.
+Produzco yo misma: Photoshop, Illustrator, Premiere, CapCut, Canva y fotografía.
 
-* Visitas al blog propio y posiciones ganadas en búsquedas de Cusco.
+Puedo empezar de inmediato. Cusco es mi ciudad. Me gustaría que la comunicación digital esté a la altura de la reputación que la clínica ya tiene en Google.
 
-* Tiempo de respuesta en mensajes de Instagram, Facebook y WhatsApp.
+**Shantall Zarai Ascue Valdez**  
++51 990 551 461 · shan.asdez@gmail.com · linkedin.com/in/shantallzarai
 
-* Piezas producidas y publicadas contra lo planificado.
-
-**POR QUÉ CREO QUE ENCAJO EN ESTE PUESTO**
-
-Vengo de comunicación institucional pública. En la Biblioteca Municipal del Cusco manejé fotografía oficial, redes, protocolo y eventos de una institución del Estado, donde cada publicación pasa por autorizaciones y donde el tono equivocado tiene consecuencias. Ese rigor es el mismo que exige una clínica: en salud no se improvisa, no se promete resultados y no se publica nada sin respaldo médico.
-
-Fui reportera y locutora en televisión y radio en Exitosa Noticias e Inka Visión. Sé entrevistar a un especialista y sacarle en veinte minutos lo que necesito para un artículo o un video. Sé estar frente a cámara y sé cerrar con plazos ajustados. Eso significa que puedo ser vocera de la clínica en cobertura de campañas y no solamente editar las piezas.
-
-Como cofundadora y CMO de ADIS trabajo estrategia de marca y contenido para negocios reales de la región: turismo, comercio, producción. Estoy acostumbrada a definir posicionamiento, ejecutar el calendario, producir las piezas y reportar resultados, todo dentro del mismo rol y con presupuestos ajustados.
-
-Y produzco yo misma: Photoshop, Illustrator, Premiere, CapCut, Canva y fotografía. No necesito derivar cada pieza a un proveedor externo, lo que en la práctica significa menor costo y mayor velocidad para la clínica.
-
-Puedo empezar de inmediato y me interesa quedarme a largo plazo. Cusco es mi ciudad y la Clínica Peruano Suiza es una institución que la gente de acá respeta. Me gustaría que la comunicación digital esté a la altura de esa reputación.
-
-**Shantall Zarai Ascue Valdez**
-
-\+51 990 551 461   ·   shan.asdez@gmail.com   ·   linkedin.com/in/shantallzarai
-
-*Quedo a disposición para ampliar cualquiera de estos puntos en una entrevista.*
+*Quedo a disposición para ampliar cualquiera de estos puntos.*
