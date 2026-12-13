@@ -307,89 +307,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Espacio de Trabajo 3D - Layout Intercalado Inverso */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-900/20 to-transparent">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-8 fade-in">
-            <h2 className="font-serif text-2xl md:text-3xl font-bold text-white mb-4">
-              Mi Espacio de Trabajo Virtual
-            </h2>
-            <p className="text-base md:text-lg text-cortex-200 max-w-3xl mx-auto">
-              Una representación 3D del ambiente donde nacen las ideas y se construyen los proyectos.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 items-center">
-            {/* Room 3D Viewer - Contenedor izquierdo */}
-            <div className="lg:col-span-2 flex justify-center items-center h-80 md:h-96 fade-in">
-              <div className="w-full h-full">
-                <Room3DViewer />
-              </div>
-            </div>
-
-            {/* Información del workspace - Contenedor derecho */}
-            <div className="lg:col-span-2 fade-in">
-              <div className="bg-gradient-to-br from-slate-800/30 to-slate-700/20 backdrop-blur-xl border border-slate-500/20 rounded-2xl p-8 shadow-xl">
-                <div className="flex items-start space-x-4 mb-6">
-                  <div className="w-12 h-12 bg-gradient-to-br from-emerald-500 to-cyan-500 rounded-xl flex items-center justify-center shadow-lg">
-                    <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-serif text-xl font-bold bg-gradient-to-r from-white to-slate-200 bg-clip-text text-transparent mb-2">
-                      Donde la Magia Sucede
-                    </h3>
-                    <p className="text-slate-400 text-sm">Arquitectura para la productividad máxima</p>
-                  </div>
-                </div>
-
-                <div className="space-y-4">
-                  <p className="text-slate-300 leading-relaxed">
-                    Este espacio 3D representa mi filosofía de trabajo: minimalismo funcional, 
-                    herramientas de alta calidad y un ambiente que fomenta el deep work.
-                  </p>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div className="space-y-3">
-                      <div className="flex items-start space-x-3">
-                        <div className="w-2 h-2 bg-emerald-400 rounded-full mt-2 flex-shrink-0"></div>
-                        <span className="text-slate-400 text-sm">Setup dual monitor</span>
-                      </div>
-                      <div className="flex items-start space-x-3">
-                        <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2 flex-shrink-0"></div>
-                        <span className="text-slate-400 text-sm">Biblioteca técnica</span>
-                      </div>
-                    </div>
-                    <div className="space-y-3">
-                      <div className="flex items-start space-x-3">
-                        <div className="w-2 h-2 bg-emerald-400 rounded-full mt-2 flex-shrink-0"></div>
-                        <span className="text-slate-400 text-sm">Iluminación optimizada</span>
-                      </div>
-                      <div className="flex items-start space-x-3">
-                        <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2 flex-shrink-0"></div>
-                        <span className="text-slate-400 text-sm">Ambiente enfocado</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="pt-4">
-                    <ThemedButton
-                      href="/cortex"
-                      variant="neural"
-                      size="sm"
-                      icon={<Brain className="h-4 w-4" />}
-                    >
-                      Explorar Brain 3D
-                    </ThemedButton>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Información Relevante para Visitantes */}
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
@@ -943,6 +860,128 @@ export default function HomePage() {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Mi Espacio de Trabajo Virtual - Sección Final */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-900/30 to-transparent">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12 fade-in">
+            <h2 className="font-serif text-3xl md:text-4xl font-bold bg-gradient-to-br from-white to-slate-300 bg-clip-text text-transparent mb-6">
+              Mi Estudio Digital
+            </h2>
+            <p className="text-xl text-slate-300 max-w-4xl mx-auto leading-relaxed">
+              Una representación fiel de mi espacio de trabajo: donde la productividad se encuentra con la pasión 
+              y cada línea de código cobra vida.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 items-center">
+            {/* Room 3D Viewer - Contenedor izquierdo */}
+            <div className="lg:col-span-2 flex justify-center items-center h-96 md:h-[32rem] fade-in">
+              <div className="w-full h-full">
+                <Room3DViewer />
+              </div>
+            </div>
+
+            {/* Información detallada del workspace - Contenedor derecho */}
+            <div className="lg:col-span-2 fade-in">
+              <div className="bg-gradient-to-br from-slate-800/40 to-slate-700/20 backdrop-blur-xl border border-slate-500/30 rounded-2xl p-8 shadow-2xl">
+                <div className="flex items-start space-x-4 mb-6">
+                  <div className="w-16 h-16 bg-gradient-to-br from-emerald-500 to-cyan-500 rounded-2xl flex items-center justify-center shadow-lg">
+                    <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-2xl font-bold bg-gradient-to-r from-white to-slate-200 bg-clip-text text-transparent mb-2">
+                      Command Center Personal
+                    </h3>
+                    <p className="text-slate-400 text-sm">Arquitectura para el máximo rendimiento</p>
+                  </div>
+                </div>
+
+                <div className="space-y-6">
+                  <p className="text-slate-300 leading-relaxed text-lg">
+                    Cada elemento ha sido cuidadosamente seleccionado para crear un ambiente que maximiza 
+                    la concentración, creatividad y productividad. Este es mi laboratorio digital.
+                  </p>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className="space-y-4">
+                      <h4 className="text-emerald-400 font-semibold text-sm uppercase tracking-wide">Hardware Setup</h4>
+                      <div className="space-y-3">
+                        <div className="flex items-start space-x-3">
+                          <div className="w-2 h-2 bg-emerald-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-slate-400 text-sm">Triple monitor 4K setup</span>
+                        </div>
+                        <div className="flex items-start space-x-3">
+                          <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-slate-400 text-sm">Teclado retroiluminado personalizado</span>
+                        </div>
+                        <div className="flex items-start space-x-3">
+                          <div className="w-2 h-2 bg-blue-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-slate-400 text-sm">Mouse ergonómico blanco</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="space-y-4">
+                      <h4 className="text-cyan-400 font-semibold text-sm uppercase tracking-wide">Ambiente</h4>
+                      <div className="space-y-3">
+                        <div className="flex items-start space-x-3">
+                          <div className="w-2 h-2 bg-emerald-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-slate-400 text-sm">Biblioteca técnica completa</span>
+                        </div>
+                        <div className="flex items-start space-x-3">
+                          <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-slate-400 text-sm">Iluminación LED optimizada</span>
+                        </div>
+                        <div className="flex items-start space-x-3">
+                          <div className="w-2 h-2 bg-blue-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <span className="text-slate-400 text-sm">Escritorio L-Shape ergonómico</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="pt-6 border-t border-slate-600/30">
+                    <div className="flex flex-col sm:flex-row gap-4">
+                      <ThemedButton
+                        href="/cortex"
+                        variant="neural"
+                        size="sm"
+                        icon={<Brain className="h-4 w-4" />}
+                      >
+                        Explorar Brain 3D
+                      </ThemedButton>
+                      <ThemedButton
+                        href="/proyectos"
+                        variant="genetic"
+                        size="sm"
+                        icon={<Code className="h-4 w-4" />}
+                      >
+                        Ver Proyectos
+                      </ThemedButton>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Filosofía del workspace */}
+          <div className="mt-16 text-center fade-in">
+            <div className="bg-gradient-to-br from-slate-800/20 to-slate-700/10 backdrop-blur-xl border border-slate-500/20 rounded-2xl p-8 max-w-4xl mx-auto">
+              <h4 className="font-serif text-xl font-bold text-white mb-4">
+                "El ambiente moldea la mente, la mente moldea el futuro"
+              </h4>
+              <p className="text-slate-400 leading-relaxed">
+                Cada detalle de este espacio está diseñado para fomentar el estado de flow. 
+                Desde la disposición de los monitores hasta la organización de los libros, 
+                todo sirve a un propósito: maximizar la capacidad de crear soluciones que importen.
+              </p>
             </div>
           </div>
         </div>

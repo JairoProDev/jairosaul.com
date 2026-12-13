@@ -55,120 +55,233 @@ function ProceduralRoom({ scale = 1 }: { scale: number }) {
     <group ref={groupRef} scale={scale}>
       {/* Suelo */}
       <mesh position={[0, -1.5, 0]} receiveShadow>
-        <boxGeometry args={[8, 0.1, 8]} />
-        <meshStandardMaterial color="#2d3748" roughness={0.8} />
+        <boxGeometry args={[10, 0.1, 10]} />
+        <meshStandardMaterial color="#1a202c" roughness={0.8} />
       </mesh>
 
       {/* Paredes */}
-      <mesh position={[0, 1, -4]} receiveShadow>
-        <boxGeometry args={[8, 5, 0.1]} />
-        <meshStandardMaterial color="#4a5568" roughness={0.9} />
+      <mesh position={[0, 1, -5]} receiveShadow>
+        <boxGeometry args={[10, 5, 0.1]} />
+        <meshStandardMaterial color="#2d3748" roughness={0.9} />
       </mesh>
 
-      <mesh position={[-4, 1, 0]} receiveShadow>
-        <boxGeometry args={[0.1, 5, 8]} />
-        <meshStandardMaterial color="#4a5568" roughness={0.9} />
+      <mesh position={[-5, 1, 0]} receiveShadow>
+        <boxGeometry args={[0.1, 5, 10]} />
+        <meshStandardMaterial color="#2d3748" roughness={0.9} />
       </mesh>
 
-      <mesh position={[4, 1, 0]} receiveShadow>
-        <boxGeometry args={[0.1, 5, 8]} />
-        <meshStandardMaterial color="#4a5568" roughness={0.9} />
+      <mesh position={[5, 1, 0]} receiveShadow>
+        <boxGeometry args={[0.1, 5, 10]} />
+        <meshStandardMaterial color="#2d3748" roughness={0.9} />
       </mesh>
 
       {/* Techo */}
       <mesh position={[0, 3.5, 0]} receiveShadow>
-        <boxGeometry args={[8, 0.1, 8]} />
-        <meshStandardMaterial color="#2d3748" roughness={0.8} />
+        <boxGeometry args={[10, 0.1, 10]} />
+        <meshStandardMaterial color="#1a202c" roughness={0.8} />
       </mesh>
 
-      {/* Escritorio */}
-      <mesh position={[2, -0.5, -2]} castShadow receiveShadow>
-        <boxGeometry args={[2, 0.1, 1]} />
-        <meshStandardMaterial color="#8b4513" roughness={0.6} />
+      {/* Escritorio L-Shape (más realista) */}
+      {/* Superficie principal */}
+      <mesh position={[1.5, -0.4, -2.5]} castShadow receiveShadow>
+        <boxGeometry args={[3, 0.08, 1.5]} />
+        <meshStandardMaterial color="#4a5568" roughness={0.4} />
       </mesh>
 
-      {/* Patas del escritorio */}
+      {/* Extensión lateral */}
+      <mesh position={[3.2, -0.4, -1.2]} castShadow receiveShadow>
+        <boxGeometry args={[0.4, 0.08, 1.4]} />
+        <meshStandardMaterial color="#4a5568" roughness={0.4} />
+      </mesh>
+
+      {/* Patas del escritorio (mejor distribuidas) */}
       {[
-        [1.8, -1, -1.8],
-        [2.2, -1, -1.8],
-        [1.8, -1, -2.2],
-        [2.2, -1, -2.2]
+        [0.5, -1, -2.8],
+        [2.5, -1, -2.8],
+        [0.5, -1, -1.7],
+        [3.4, -1, -1.2],
+        [3.0, -1, -0.5]
       ].map((position, index) => (
         <mesh key={index} position={position as [number, number, number]} castShadow>
-          <boxGeometry args={[0.1, 1, 0.1]} />
-          <meshStandardMaterial color="#654321" />
+          <boxGeometry args={[0.08, 1.2, 0.08]} />
+          <meshStandardMaterial color="#2d3748" />
         </mesh>
       ))}
 
-      {/* Monitor */}
-      <mesh position={[2, -0.2, -2.3]} castShadow>
-        <boxGeometry args={[0.8, 0.5, 0.05]} />
+      {/* Setup de 3 monitores */}
+      {/* Monitor central */}
+      <mesh position={[1.5, -0.1, -2.8]} castShadow>
+        <boxGeometry args={[0.6, 0.4, 0.05]} />
         <meshStandardMaterial color="#000000" />
       </mesh>
-
-      {/* Pantalla del monitor */}
-      <mesh position={[2, -0.2, -2.27]} castShadow>
-        <boxGeometry args={[0.7, 0.4, 0.01]} />
+      <mesh position={[1.5, -0.1, -2.76]} castShadow>
+        <boxGeometry args={[0.55, 0.35, 0.01]} />
         <meshStandardMaterial 
-          color="#1a365d" 
-          emissive="#0066cc" 
+          color="#0f4c75" 
+          emissive="#3182ce" 
+          emissiveIntensity={0.4}
+        />
+      </mesh>
+
+      {/* Monitor izquierdo */}
+      <mesh position={[0.7, -0.1, -2.7]} castShadow rotation={[0, 0.2, 0]}>
+        <boxGeometry args={[0.6, 0.4, 0.05]} />
+        <meshStandardMaterial color="#000000" />
+      </mesh>
+      <mesh position={[0.7, -0.1, -2.66]} castShadow rotation={[0, 0.2, 0]}>
+        <boxGeometry args={[0.55, 0.35, 0.01]} />
+        <meshStandardMaterial 
+          color="#0f4c75" 
+          emissive="#38a169" 
+          emissiveIntensity={0.4}
+        />
+      </mesh>
+
+      {/* Monitor derecho */}
+      <mesh position={[2.3, -0.1, -2.7]} castShadow rotation={[0, -0.2, 0]}>
+        <boxGeometry args={[0.6, 0.4, 0.05]} />
+        <meshStandardMaterial color="#000000" />
+      </mesh>
+      <mesh position={[2.3, -0.1, -2.66]} castShadow rotation={[0, -0.2, 0]}>
+        <boxGeometry args={[0.55, 0.35, 0.01]} />
+        <meshStandardMaterial 
+          color="#0f4c75" 
+          emissive="#3182ce" 
+          emissiveIntensity={0.4}
+        />
+      </mesh>
+
+      {/* Laptop en la extensión lateral */}
+      <mesh position={[3.2, -0.32, -1.2]} castShadow>
+        <boxGeometry args={[0.3, 0.02, 0.2]} />
+        <meshStandardMaterial color="#1a202c" />
+      </mesh>
+
+      {/* Pantalla del laptop */}
+      <mesh position={[3.2, -0.2, -1.3]} castShadow rotation={[-0.3, 0, 0]}>
+        <boxGeometry args={[0.28, 0.18, 0.01]} />
+        <meshStandardMaterial 
+          color="#0f4c75" 
+          emissive="#3182ce" 
           emissiveIntensity={0.3}
         />
       </mesh>
 
-      {/* Silla */}
-      <mesh position={[2, -0.8, -0.5]} castShadow receiveShadow>
-        <boxGeometry args={[0.6, 0.1, 0.6]} />
+      {/* Teclado retroiluminado */}
+      <mesh position={[1.5, -0.35, -2]} castShadow>
+        <boxGeometry args={[0.4, 0.02, 0.15]} />
         <meshStandardMaterial color="#2d3748" />
       </mesh>
 
-      <mesh position={[2, 0, -0.5]} castShadow>
-        <boxGeometry args={[0.6, 0.8, 0.1]} />
-        <meshStandardMaterial color="#2d3748" />
-      </mesh>
-
-      {/* Librero */}
-      <mesh position={[-2.5, 0.5, -3.5]} castShadow receiveShadow>
-        <boxGeometry args={[1, 3, 0.3]} />
-        <meshStandardMaterial color="#8b4513" roughness={0.7} />
-      </mesh>
-
-      {/* Libros */}
-      {[0, 0.5, 1, 1.5].map((yOffset, index) => (
-        <mesh key={index} position={[-2.5, -0.5 + yOffset, -3.35]} castShadow>
-          <boxGeometry args={[0.8, 0.1, 0.2]} />
+      {/* Teclas del teclado con retroiluminación */}
+      {Array.from({ length: 15 }, (_, i) => (
+        <mesh key={i} position={[1.2 + (i % 5) * 0.06, -0.34, -2.05 + Math.floor(i / 5) * 0.05]} castShadow>
+          <boxGeometry args={[0.04, 0.005, 0.04]} />
           <meshStandardMaterial 
-            color={index % 2 === 0 ? "#dc143c" : "#4169e1"} 
-            roughness={0.8}
+            color="#4a5568" 
+            emissive={i % 2 === 0 ? "#3182ce" : "#ffffff"} 
+            emissiveIntensity={0.3}
           />
         </mesh>
       ))}
 
-      {/* Ventana */}
-      <mesh position={[3.95, 1.5, -1]} castShadow>
-        <boxGeometry args={[0.05, 2, 1.5]} />
+      {/* Mouse blanco */}
+      <mesh position={[2.1, -0.34, -2]} castShadow>
+        <boxGeometry args={[0.06, 0.03, 0.1]} />
+        <meshStandardMaterial color="#f7fafc" roughness={0.2} />
+      </mesh>
+
+      {/* Silla ergonómica */}
+      <mesh position={[1.5, -0.8, -0.8]} castShadow receiveShadow>
+        <boxGeometry args={[0.6, 0.1, 0.6]} />
+        <meshStandardMaterial color="#1a202c" />
+      </mesh>
+
+      <mesh position={[1.5, 0, -0.8]} castShadow>
+        <boxGeometry args={[0.6, 0.8, 0.1]} />
+        <meshStandardMaterial color="#2d3748" />
+      </mesh>
+
+      {/* Estante grande detrás con muchos libros */}
+      <mesh position={[1.5, 1, -4.8]} castShadow receiveShadow>
+        <boxGeometry args={[4, 4, 0.3]} />
+        <meshStandardMaterial color="#2d3748" roughness={0.7} />
+      </mesh>
+
+      {/* Estantes horizontales */}
+      {[0.5, 1.2, 1.9, 2.6].map((yPos, shelfIndex) => (
+        <mesh key={shelfIndex} position={[1.5, yPos - 1, -4.65]} castShadow>
+          <boxGeometry args={[3.8, 0.05, 0.25]} />
+          <meshStandardMaterial color="#4a5568" />
+        </mesh>
+      ))}
+
+      {/* Muchos libros en los estantes */}
+      {Array.from({ length: 40 }, (_, i) => {
+        const shelf = Math.floor(i / 10);
+        const bookInShelf = i % 10;
+        const colors = ["#3182ce", "#38a169", "#805ad5", "#d69e2e", "#e53e3e", "#319795"];
+        return (
+          <mesh 
+            key={i} 
+            position={[
+              -0.3 + (bookInShelf * 0.08), 
+              0.55 + (shelf * 0.7) - 1, 
+              -4.6
+            ]} 
+            castShadow
+          >
+            <boxGeometry args={[0.06, Math.random() * 0.2 + 0.15, 0.2]} />
+            <meshStandardMaterial 
+              color={colors[Math.floor(Math.random() * colors.length)]} 
+              roughness={0.8}
+            />
+          </mesh>
+        );
+      })}
+
+      {/* Plantas decorativas */}
+      <mesh position={[0, -0.3, -3.5]} castShadow>
+        <cylinderGeometry args={[0.15, 0.15, 0.3]} />
+        <meshStandardMaterial color="#2d3748" />
+      </mesh>
+
+      <mesh position={[0, 0, -3.5]} castShadow>
+        <sphereGeometry args={[0.2]} />
+        <meshStandardMaterial color="#38a169" />
+      </mesh>
+
+      {/* Ventana con vista */}
+      <mesh position={[4.95, 1.5, -2]} castShadow>
+        <boxGeometry args={[0.05, 2.5, 3]} />
         <meshStandardMaterial 
-          color="#87ceeb" 
+          color="#4299e1" 
           transparent 
-          opacity={0.6}
+          opacity={0.3}
           roughness={0.1}
         />
       </mesh>
 
-      {/* Lámpara de techo */}
-      <mesh position={[0, 3, 0]} castShadow>
-        <sphereGeometry args={[0.3, 16, 16]} />
+      {/* Iluminación LED en el techo */}
+      <mesh position={[1.5, 3.4, -2]} castShadow>
+        <boxGeometry args={[2, 0.05, 0.1]} />
         <meshStandardMaterial 
           color="#ffffff" 
-          emissive="#ffff88" 
-          emissiveIntensity={0.5}
+          emissive="#3182ce" 
+          emissiveIntensity={0.6}
         />
       </mesh>
 
-      {/* Alfombra */}
-      <mesh position={[0, -1.45, 1]} receiveShadow>
-        <boxGeometry args={[3, 0.02, 2]} />
-        <meshStandardMaterial color="#8b0000" roughness={0.9} />
+      {/* Alfombra azul */}
+      <mesh position={[1.5, -1.45, 0]} receiveShadow>
+        <boxGeometry args={[4, 0.02, 3]} />
+        <meshStandardMaterial color="#2b6cb0" roughness={0.9} />
+      </mesh>
+
+      {/* Detalles adicionales: cables organizados */}
+      <mesh position={[1.5, -0.45, -2.5]} castShadow>
+        <cylinderGeometry args={[0.02, 0.02, 0.3]} />
+        <meshStandardMaterial color="#1a202c" />
       </mesh>
     </group>
   );
