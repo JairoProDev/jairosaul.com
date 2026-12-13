@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'standalone',
   // Optimizaciones de rendimiento
   experimental: {
     optimizePackageImports: ['lucide-react', '@react-three/fiber', '@react-three/drei'],
@@ -134,6 +135,13 @@ const nextConfig = {
       { source: '/proyectos', destination: '/projects', permanent: true },
       { source: '/proyectos/archive', destination: '/projects/archive', permanent: true },
       { source: '/proyectos/:slug', destination: '/projects/:slug', permanent: true },
+    ];
+  },
+
+  async rewrites() {
+    return [
+      { source: '/migration', destination: '/migration/index.html' },
+      { source: '/migration/', destination: '/migration/index.html' },
     ];
   },
 };
